@@ -270,6 +270,9 @@ QUOTE_FIX = [
     (r"thinks" + M + r" ‘can be distinct from the’ I ‘that intuits", r"thinks\1 can be distinct from the ‘I’ that intuits"),
     (r"space" + M + r" ‘\(geometry", r"space\1 (geometry"),
     (r"Reflection" + M + r" “\(reflexio", r"Reflection\1 (reflexio"),
+    # misreadings of words broken at a line end, which word-fixes.tsv cannot reach before the lines are joined
+    (r"\badvence\b", "advance"), (r"\bcompletelyadequate\b", "completely adequate"),
+    (r"\bprincipleto\b", "principle to"), (r"intużtion", "intuition"),
 ]
 
 

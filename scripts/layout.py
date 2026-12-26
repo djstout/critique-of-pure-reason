@@ -321,7 +321,7 @@ HAND_LINES = {20: [(0, None)], 22: [(0, None)], 58: [(0, 17)], 130: [(0, 13)], 1
 # passages from hand.md set after a page's text: the leaf of pp. 392-393, missing from the scan ("<!-- Page P:999 -->")
 AFTER_PAGE = {420}
 # notes the search does not find by their type: (page) -> the first words of the note's first line (None: no note)
-NOTES_AT = {23: "^ [This motto", 313: "1 [Grille", 68: "^ [mir added", 102: "^ [subsistierend", 400: "• Some philosophers", 492: "“[Willkür", 518: "“[eigentliche"}
+NOTES_AT = {23: "^ [This motto", 144: "1 [Gelegenheits", 313: "1 [Grille", 68: "^ [mir added", 102: "^ [subsistierend", 400: "• Some philosophers", 492: "“[Willkür", 518: "“[eigentliche"}
 NOTE_RUN_ON = []
 # a note's later paragraph whose first line the search takes for a note of its own: (page, as read)
 NOTE_GOES_ON = []
@@ -798,33 +798,11 @@ NOTE_LINE = "\u2028"    # a line break within a note (notes are one line each): 
 # Words broken at a line end that the dictionary does not know (Latin, German, names), checked on the scan: JOIN
 # are one word, KEEP are hyphenated. proofreading/hyphens.md lists every hyphen kept at a line end.
 JOIN = {
-    "engag-ing", "colonisa-tions", "there-fore", "patheti-kon",
-    "Bally-heigue",
-    "Barnolds-wick",
-    "Cole-hill",
-    "Farm-hill",
-    "Gehörs-störungen",
-    "Hawk-hurst",
-    "Heb-born",
-    "Hugh-enden",
-    "Pet-worth",
-    "Quedlin-burg",
-    "Sebasto-pol",
-    "Théra-peutique",
-    "Tregar-then",
-    "Willing-ton",
-    "abon-damment",
-    "antérieure-ment",
-    "arti-ficiel",
-    "com-pléter",
-    "cous-tume",
-    "déses-poir",
-    "enterre-ment",
-    "fore-saw",
-    "in-dividualisation",
-    "rap-portaient",
-    "tom-bèrent",
-    "éveil-lait",
+    "Appear-ances", "Con-cepts", "Wechsel-wirkung", "ad-vence", "ampli-tudinis", "appear-ances", "character-ised",
+    "com-pletelyadequate", "con-cepts", "con-sequens", "con-struct", "hypos-tatises", "ideals-sievenden", "in-nabilis",
+    "intus-susceptionem", "intuż-tion", "mem-ber", "meta-physica", "moral-ised", "op-posite", "polysyllo-gistica",
+    "prin-cipleto", "prosyllo-gismos", "quae-stiones", "re-putans", "recog-nising", "recognis-ing", "sensi-tivum",
+    "refuta-tions", "condi-tions",
 }
 KEEP = set()
 KEPT = []

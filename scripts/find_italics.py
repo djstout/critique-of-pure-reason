@@ -53,6 +53,22 @@ def slant(pdf):
     return out
 
 
+def word_medians():
+    """Each common word's median score through the book. Some upright words lean by their letters (of, We, On):
+    a word is italic only when it leans clearly more than it usually does (Kant edition)."""
+    scores = {}
+    for f in SLANT.glob("*.tsv"):
+        for row in f.read_text(encoding="utf-8").splitlines():
+            sc, *_, w = row.split("\t")
+            if sc != "-":
+                for t in TOKEN.findall(w):
+                    scores.setdefault(t, []).append(float(sc))
+    return {t: sorted(v)[len(v) // 2] for t, v in scores.items() if len(v) >= 30}
+
+
+MEDIAN = {}
+
+
 def flags(words):
     """Italic flags on (score, token) pairs: high scorers, then fairly high neighbours."""
     n = len(words)
@@ -62,14 +78,17 @@ def flags(words):
             or t == "Cf" or t.isdigit() or GREEK.search(t) is not None for sc, t in words]
     # a short word in A or W (A, As, We, Awe) leans by its diagonal strokes, and so does a lone a or we: they seed a
     # phrase only when they lean far more
-    f = [sc is not None and sc >= (LEANING if t[:1] in "AW" and len(t) <= 3 or t in ("a", "we") else HIGH) and not caps[i]
-         for i, (sc, t) in enumerate(words)]
+    f = [sc is not None and sc >= max(LEANING if t[:1] in "AW" and len(t) <= 3 or t in ("a", "we") else HIGH,
+                                      MEDIAN.get(t, 0) + 0.07 if MEDIAN.get(t, 9) < HIGH else 0)
+         and not caps[i] for i, (sc, t) in enumerate(words)]
     changed = True
     while changed:
         changed = False
         for i in range(n):
             sc = words[i][0]
             low = LOW_CAPITAL if words[i][1][:1].isupper() else LOW
+            if MEDIAN.get(words[i][1], 9) < HIGH:
+                low = max(low, MEDIAN[words[i][1]] + 0.04)
             if f[i] or sc is None or sc < low or caps[i]:
                 continue
             if (i and f[i - 1]) or (i + 1 < n and f[i + 1]):
@@ -291,7 +310,36 @@ def turn_quotes(text):
     return "\n".join(lines)
 
 
+ENGLISH = set("the of and for to a is as with by that which this not be are on from added reading omitted "
+              "edition first second here used it its or".split())
+
+
+def translator_notes(text):
+    """Kemp Smith's bracketed notes set the German in italics: a note that is only Kant's word or phrase, and the
+    readings he adopts (Reading, with Erdmann, X for Y; Adding, with Erdmann, X). The slant of the notes' small type
+    finds only some of it, so these are set whole (Kant edition)."""
+    plain = lambda x: x.replace("*", "")
+
+    def one(m):
+        head, body = m.group(1), m.group(2)
+        b = plain(body)
+        r = re.fullmatch(r"(Reading, with [^,]+(?:, [^,]+)*?, )(.+?) for (.+?)(\.?)", b)
+        if r and len(r.group(2)) < 80:
+            return f"{head}[{r.group(1)}*{r.group(2)}* for *{r.group(3)}*{r.group(4)}]"
+        r = re.fullmatch(r"(Adding, with [^,]+, )(.+?)(\.?)", b)
+        if r:
+            return f"{head}[{r.group(1)}*{r.group(2)}*{r.group(3)}]"
+        ws = re.findall(r"[A-Za-zÀ-ž]+", b)
+        if ws and len(ws) <= 10 and not any(w.lower() in ENGLISH for w in ws) and not re.search(r"\d", b) \
+                and not re.match(r"(Above|Cf|See|In [AB]\b|Kant|i\.e)", b):
+            core = b.rstrip(".")
+            return f"{head}[*{core}*{b[len(core):]}]"
+        return m.group(0)
+    return re.sub(r"^(\[\^\d+\]: )\[(.*)\]$", one, text, flags=re.M)
+
+
 def main():
+    MEDIAN.update(word_medians())
     marks = read_marks()
     pages = page_text.load()
     src = SOURCE.read_text(encoding="utf-8")
@@ -430,6 +478,8 @@ def main():
     text = re.sub(r"<i>[^<]*</i>", lambda m: m.group(0).replace("*", ""), text)
     text = text.replace("MITCHAM, SURREY, “10th", "MITCHAM, SURREY, 10th")    # a speck read as a mark
     text = text.replace("Hollandsch voor” to wit “?’", "Hollandsch voor “*to wit*”?’")   # nested quotes the pairing turns
+    text = translator_notes(text)
+    text = re.sub(r"(?<![*\w])(a (?:priori|posteriori))(?![*\w])", r"*\1*", text)   # always italic in the book
     OUT.write_text(text, encoding="utf-8")
     LIST.write_text("# Italics found on the scan\n\nBy scripts/find_italics.py from the slant of each word. Mark a wrong "
                     "row `drop`, add a missed phrase as `keep`.\n\n| PDF | phrase | found | mark |\n|---|---|---|---|\n"

@@ -1,5 +1,5 @@
 import re, html, sys
-sys.path.insert(0, ".")
+sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parent.parent))
 import reconcile
 base = next(iter(reconcile.HOCR)); path = reconcile.HOCR[base]
 pages = path.read_text(encoding="utf-8").split('<div class="ocr_page"')[1:]

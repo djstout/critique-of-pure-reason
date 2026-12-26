@@ -56,7 +56,7 @@ OUT = ROOT / "proofreading" / "text.md"
 def measure(p):
     """The page's pitches. The text is set at a line pitch of about 100 pixels, the notes at about 75; a note stands
     below a wider space."""
-    return {"small": 86, "tie": 0, "tie_size": 0, "note_gap": 140, "continued_gap": 170, "note_pitch": 86}
+    return {"small": 86, "tie": 0, "tie_size": 0, "note_gap": 118, "continued_gap": 125, "note_pitch": 86}
 
 
 def scale(p):
@@ -138,7 +138,8 @@ STRUCTURE = [
                    "Section 1", "The Logical Employment of the Understanding")]),
     (129, 20, 6, [h(6, "~The Clue to the Discovery of all Pure Concepts of the Understanding", "Section 2", "§ 9 ^",
                     "The Logical Function of the Understanding in Judgments")]),
-    (134, 0, 5, [h(6, "~The Clue to the Discovery of all Pure Concepts of the Understanding", "Section 3",
+    # (§ 10, which the note on this page names, stands between the two in B; the scan shows only its space)
+    (134, 0, 5, [h(6, "~The Clue to the Discovery of all Pure Concepts of the Understanding", "Section 3", "§ 10 ^",
                    "The Pure Concepts of the Understanding, or Categories")]),
     (138, 28, 1, [h(7, "§ 11 ^")]),
     (141, 4, 1, [h(7, "§ 12")]),
@@ -198,10 +199,10 @@ STRUCTURE = [
     (238, 0, 0, ["{minor} Proof ^"]),
     (243, 0, 4, [h(8, "B", "Second Analogy", "Principle of Succession in Time, in accordance with the Law of "
                                             "Causality ^")]),
-    (243, 7, 1, ["{minor} Proof"]),
+    (243, 6, 1, ["{minor} Proof"]),
     (258, 4, 4, [h(8, "C", "Third Analogy", "Principle of Coexistence, in accordance with the Law of Reciprocity "
                                            "or Community")]),
-    (258, 11, 1, ["{minor} Proof"]),
+    (258, 10, 1, ["{minor} Proof"]),
     (264, 0, 0, [h(7, "4", "The Postulates of Empirical Thought in General")]),
     (264, 7, 1, ["{minor} *Explanation*"]),
     (269, 5, 1, [h(8, "Refutation of Idealism")]),
@@ -263,7 +264,7 @@ STRUCTURE = [
                             "Intuition")]),
     (488, 25, 3, [h(7, "Concluding Note on the Solution of the Mathematical-transcendental Ideas, and Preliminary "
                        "Observation on the Solution of the Dynamical-transcendental Ideas")]),
-    (491, 8, 3, [h(7, "III", "Solution of the Cosmological Idea of Totality in the Derivation of Cosmical Events "
+    (491, 8, 3, [h(7, "III", "Solution of the Cosmological Idea ^ of Totality in the Derivation of Cosmical Events "
                              "from their Causes")]),
     (494, 18, 2, [h(8, "Possibility of Causality through Freedom, in Harmony with the Universal Law of Natural "
                        "Necessity")]),
@@ -320,7 +321,7 @@ HAND_LINES = {20: [(0, None)], 22: [(0, None)], 58: [(0, 17)], 130: [(0, 13)], 1
 # passages from hand.md set after a page's text: the leaf of pp. 392-393, missing from the scan ("<!-- Page P:999 -->")
 AFTER_PAGE = {420}
 # notes the search does not find by their type: (page) -> the first words of the note's first line (None: no note)
-NOTES_AT = {23: "[This motto"}
+NOTES_AT = {23: "^ [This motto", 313: "1 [Grille", 68: "^ [mir added", 102: "^ [subsistierend", 400: "• Some philosophers", 492: "“[Willkür", 518: "“[eigentliche"}
 NOTE_RUN_ON = []
 # a note's later paragraph whose first line the search takes for a note of its own: (page, as read)
 NOTE_GOES_ON = []
@@ -337,7 +338,7 @@ PROSE_LINES = []
 GATHERING_MARK = re.compile(r"(?:\d\s?)?[A-Z]{1,2}")
 MARK = r"(?:[*°®•†‡^]|\d{1,2})"
 # note lines whose superior figure the readings took for a quotation mark or dropped: (page, as read) -> as printed
-NOTE_MARKS = {}
+NOTE_MARKS = {(23, "[This motto"): "^ [This motto"}
 MARGIN = ROOT / "proofreading" / "margin-notes.md"      # (the book has none: its margins carry the A and B pages)
 NOTE_OPEN, NOTE_CLOSE = "⟦", "⟧"
 MARGIN_AT = {}
@@ -364,7 +365,9 @@ SECTION_AT = {}
 
 def vision_sections(p):
     """The section numbers Vision reads on the page, each on a line of its own: [(number, the next line's start)].
-    The Archive's reading, and so the vote, often drops such a line."""
+    The Archive's reading, and so the vote, often drops such a line. (This book has none: Vision's numbers here are
+    the page numbers of the head.)"""
+    return []
     import reconcile
     rows = [t.strip() for _, t in reconcile.vision_rows(p)] if (reconcile.VISION / f"{p:04d}.tsv").exists() else []
     out = []
@@ -387,6 +390,10 @@ def margin_notes():
     return out
 
 
+A_TEXT_NOTED = set()      # the pages with a note that gives the first edition's text
+A_TEXT_NOTE = re.compile(r"^\S{0,2}\s?\[(?:In [AB]\b|In the first edition|This heading|The next|The following|Note added|"
+                         r"This (?:paragraph|note|sentence|passage)|[^\]]*(?:substituted in B|omitted in B|in place of))")
+NOTE_OPENER = re.compile(r"^\S{0,2}\s?\[[^\]]+\]")      # a translator's note, its mark garbled or lost
 NOTE_START = re.compile(rf"^{MARK}(?!\s*[A-Z]{{3,}}[ ,‘’])(?:\s+(?=\S)|(?=[A-ZÀ-Ý“‘(”’]))")   # not an address ("46 GREEN STREET")
 
 
@@ -678,9 +685,45 @@ def classify(p, lines, g, taken):
                     all(smallish[j:]) and flags[j]:
                 notes_from = j
                 break
+    if notes_from == len(rows):
+        # the notes' smaller type, where the space above them is no wider than the text's pitch (a page scanned
+        # smaller): the run of small lines at the foot, from one that opens a note ("^ [Wechsel.]", "[Formen.]")
+        sized = [x[4] for _, _, x in rows if x]
+        med = statistics.median(sized) if sized else 0
+        j = len(rows)
+        while j and rows[j - 1][2] and rows[j - 1][2][4] < 0.89 * med:
+            j -= 1
+        opens = [k for k in range(j, len(rows)) if NOTE_START.match(rows[k][1]) or NOTE_OPENER.match(rows[k][1])]
+        if opens and len(rows) - j <= 45:
+            notes_from = opens[0] if opens[0] == j or not carried(p, rows[j], edge) else j
     if p in NOTES_AT:       # None: the page has no notes
         notes_from = len(rows) if NOTES_AT[p] is None else \
             next(j for j, r in enumerate(rows) if r[1].lstrip().startswith(NOTES_AT[p]))
+    # a note that gives the first edition's text ("* [In A follows the passage, omitted in B:]"), which the book
+    # sets in the text's type, below a wide space: the notes begin there
+    for j, (i, l, x) in enumerate(rows[:notes_from]):
+        two = l + " " + (rows[j + 1][1] if j + 1 < len(rows) else "")      # (the opening may take two lines)
+        if A_TEXT_NOTE.match(two) and before[j] is not None and before[j] >= m['note_gap']:
+            notes_from = j
+            break
+    # a note of Kant's above the translator's, in the body's type: its mark, below a wide space
+    for j in range(1, notes_from):
+        if NOTE_START.match(rows[j][1]) and before[j] is not None and before[j] >= m['note_gap'] and \
+                rows[j - 1][0] == rows[j][0] - 1 and not re.match(r"\d", rows[j][1]):
+            notes_from = j
+            break
+    # its text carried on to the next page, at the head of the notes: below a space twice the pitch, with nothing
+    # (a heading) between
+    carried_on = False
+    if p - 1 in A_TEXT_NOTED:
+        for j in range(1, notes_from):
+            if before[j] is not None and before[j] >= 170 and rows[j - 1][0] == rows[j][0] - 1:
+                notes_from = j
+                carried_on = True
+                break
+    if carried_on or any(A_TEXT_NOTE.match(rows[j][1] + " " + (rows[j + 1][1] if j + 1 < len(rows) else ""))
+                         for j in range(notes_from, len(rows))):
+        A_TEXT_NOTED.add(p)
     for j in range(notes_from, len(rows)):
         flags[j] = True
     if notes_from < len(rows):
@@ -815,7 +858,7 @@ DATELINE = re.compile(rf"(?:{text.MONTHS}|\b\d{{1,2}}(?:st|nd|rd|th)?)\b.*\d{{4}
 
 
 # the pages whose lines set in are verse (or an inscription, or automatic writing given line by line)
-VERSE_PAGES = set(range(1, 2000))   # this book's lines set well in are verse
+VERSE_PAGES = set()      # (the book has no verse: a line set in is centred, or a note)
 
 
 def run_in_numbers(out):
@@ -1083,7 +1126,11 @@ def main():
             if kind == "note":
                 if any(p == q and l.startswith(w) for q, w in NOTE_GOES_ON):
                     l = re.sub(r"^\S+ ", "“", l) if l[0].isdigit() else l
-                if NOTE_START.match(l) and (ind > 20 or not (cur and cur[0] == "note")) \
+                if not NOTE_START.match(l) and re.match(r"[”“’‘] ?\[", l) and \
+                        (not cur or cur[0] != "note" or re.search(r"[.?!:”’)\]]$", cur[1].rstrip())):
+                    l = "^ " + l.lstrip("”“’‘ ")          # a note's mark read as a quotation mark
+                if NOTE_START.match(l) and (ind > 20 or not (cur and cur[0] == "note")
+                                            or re.match(r"\S{1,2} ?\[", l) and re.search(r"[.?!:”’)\]]$", cur[1].rstrip())) \
                         and not any(p == q and l.startswith(w) for q, w in NOT_A_NOTE):
                     flush()
                     m = NOTE_START.match(l)

@@ -245,7 +245,8 @@ def notes(report=False):
     # prints a first-edition passage)
     have = {(cands[k][0], cands[k][2], cands[k][3]) for k in taken}
     for k, (p, top, series, v, w, raw) in enumerate(cands):
-        if k not in taken and series in "AB" and w >= 2 and (p, series, v) not in have:
+        # (but not a roman page past the prefaces: "All" at a line's start read as "A ll")
+        if k not in taken and series in "AB" and w >= 2 and (p, series, v) not in have and not (v < 1000 and p > 60):
             taken.add(k)
             have.add((p, series, v))
     gaps = []
@@ -257,7 +258,7 @@ def notes(report=False):
                 gaps.append(f"| {series} | {show(v1)} (PDF {p1}) | {show(v2)} (PDF {p2}) |")
     result = {}
     for k, (p, top, series, v, w, raw) in enumerate(cands):
-        if k in taken:
+        if k in taken and not (v < 1000 and p > 60):      # (no roman page past the prefaces: "All" read as "A ll")
             result.setdefault(p, []).append((top, f"{series} {show(v)}"))
         elif w == int(w) and (w >= 2 or series == "?" or w == 1):
             if not (w == 1 and series != "?" and any(c[0] == p and c[2] == series and c[3] == v and j in taken

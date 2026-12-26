@@ -54,192 +54,277 @@ OUT = ROOT / "proofreading" / "text.md"
 
 
 def measure(p):
-    """The page's pitches. The text is set at a line pitch of about 75 pixels; the Bibliography and Explanatory Matter
-    at about 58 and the Preller-Ritter Conspectus at about 66, each wholly in its smaller type (SMALL_TEXT). The book
-    has one footnote (Porphyry's Life, p. 22): a note stands below a wider space."""
-    m = {"small": 66, "tie": 0, "tie_size": 0, "note_gap": 110, "continued_gap": 130, "note_pitch": 66}
-    if p in SMALL_TEXT:
-        m["small"] = 0
-    return m
+    """The page's pitches. The text is set at a line pitch of about 100 pixels, the notes at about 75; a note stands
+    below a wider space."""
+    return {"small": 86, "tie": 0, "tie_size": 0, "note_gap": 140, "continued_gap": 170, "note_pitch": 86}
 
 
 def scale(p):
-    """The page's indents and margins, in pixels of its scan (every volume is scanned alike)."""
+    """The page's indents and margins, in pixels of its scan."""
     global VERSE_INDENT, SHORT, INDENT
-    VERSE_INDENT, SHORT, INDENT = 200, 100, 60
+    VERSE_INDENT, SHORT, INDENT = 270, 130, 80
 
 
-VERSE_INDENT = 200     # pixels in from the fitted left edge: verse, or a line set like it (a signature)
-SHORT = 100            # pixels short of the right edge: a paragraph's last line
-INDENT = 60            # pixels in from the fitted left edge: a paragraph's first line (the book's is about 120)
-FIRST, LAST = 13, 5999  # Porphyry's Life to the end of Volume V (a page is its volume's PDF page + 1000 a volume)
-# each volume's front matter (set from proofreading/hand.md) and the Conspectus's half-title
-SKIP = {8, 9, 10, 11, 12, 139, 1007, 1008, 1009, 1010, 1011, 2007, 2008, 2009, 2010, 2011,
-        3006, 3007, 3008, 3009, 3011, 4006, 4007, 4008, 4009, 4011}
+VERSE_INDENT = 270     # pixels in from the fitted left edge: a line set well in (a centred line)
+SHORT = 130            # pixels short of the right edge: a paragraph's last line
+INDENT = 80            # pixels in from the fitted left edge: a paragraph's first line (the book's is about 130)
+FIRST, LAST = 10, 708
+# the Antinomy's pages in two columns, set from hand.md (from p. 423, line 26)
+ANTINOMY = set(range(424, 449))  # the Translator's Preface to the Index
+# the half-title, title and copyright pages and the Contents (the edition makes its own), and the first edition's
+# table of contents (set from hand.md)
+SKIP = {4, 8, 9, 14, 15, 16, 17, 18} | ANTINOMY
 
-# Passages set wholly in the smaller type which are text, not quotations. PDF page -> the first line of the page that
-# is in it.
-SMALL_TEXT = {p: 0 for p in [*range(123, 138), *range(141, 171)]}   # the Explanatory Matter and the Conspectus
-
-ORDINALS = ["First", "Second", "Third", "Fourth", "Fifth", "Sixth", "Seventh", "Eighth", "Ninth"]
-
-
-def ennead(n):
-    return f"# The {ORDINALS[n - 1]} Ennead"
+# Passages set wholly in the smaller type which are text, not quotations (the book has none)
+SMALL_TEXT = {}
 
 
-def tractate(n, title):
-    return f"## {ORDINALS[n - 1]} Tractate: {title}"
-
-
-def section(n, title):
-    return f"## {n}. {title}"
-
-
-def sub(title):
-    return f"### {title}"
+def h(level, *parts):
+    """A heading: its level in the book (1 a Doctrine or a piece of the front or back matter, 2 a Part or a chapter of
+    the Method, … 7 a numbered §), and its lines as printed, each part a line; a part beginning with ~ is printed but
+    left out of the Contents (a title repeated above a chapter's)."""
+    return "#" * level + " " + " | ".join(parts)
 
 
 # The book's structure, each line checked on the scan: (PDF page, first line, how many lines, what they become).
-# Headings are set in the text's own wording, in title case (the book sets them in capitals).
+# Headings are set in the book's own wording, in its Contents' case (the text sets them in capitals).
 STRUCTURE = [
-    # Volume I
-    (13, 0, 4, ["# Porphyry: On the Life of Plotinus and the Arrangement of His Work",
-                "{subtitle} (Plotinus born A.D. 205 in Egypt, at Lycopolis according to Eunapius, died near Rome "
-                "A.D. 270.)"]),
-    (41, 0, 3, [ennead(1), tractate(1, "The Animate and the Man")]),
-    (53, 13, 2, [tractate(2, "On Virtue")]),
-    (62, 26, 2, [tractate(3, "On Dialectic (The Upward Way)")]),
-    (68, 0, 2, [tractate(4, "On True Happiness")]),
-    (84, 24, 2, [tractate(5, "Happiness and Extension of Time")]),
-    (89, 21, 2, [tractate(6, "Beauty")]),
-    (101, 20, 3, [tractate(7, "On the Primal Good and Secondary Forms of Good"), "{subtitle} (Otherwise, On Happiness)"]),
-    (104, 5, 2, [tractate(8, "On the Nature and Source of Evil")]),
-    (120, 23, 2, [tractate(9, "“The Reasoned Dismissal”")]),
-    (123, 0, 1, ["# Bibliography and Explanatory Matter"]),
-    (125, 0, 2, ["{center} Notes", "## I. The Text"]),
-    (125, 6, 1, ["## II. Previous Translations"]),
-    (126, 7, 1, ["## III. Method of the Present Translation"]),
-    (128, 4, 1, ["## IV. Commentaries"]),
-    (128, 10, 1, [sub("In English")]),
-    (129, 0, 1, [sub("French and German")]),
-    (129, 26, 1, ["## V. Terminology"]),
-    (130, 18, 1, [sub("The Divine Names")]),
-    (130, 30, 1, ["#### 1. The One"]),
-    (131, 14, 1, ["#### 2. The Intellectual-Principle"]),
-    (132, 8, 1, ["#### 3. The All-Soul"]),
-    (132, 38, 1, [sub("The Divine-Triad as a Unity")]),
-    (133, 21, 1, [sub("The Gods and Daimones")]),
-    (133, 38, 1, [sub("Man: His Nature, Powers and Destiny")]),
-    (135, 8, 1, [sub("Matter")]),
-    (135, 40, 1, [sub("Morality")]),
-    (136, 6, 1, [sub("The Term and the Way")]),
-    (136, 19, 1, [sub("Minor Points of Terminology")]),
-    (141, 0, 2, ["# The Preller-Ritter Extracts Forming a Conspectus of the Plotinian System"]),
-    (142, 2, 2, [section("I", "The Fall of the Souls: Their Return")]),
-    (142, 28, 1, [sub("Notes")]),
-    (143, 28, 2, [section("II", "The Grandeur of the Soul (Human and Divine)")]),
-    (144, 28, 1, [sub("Note")]),
-    (146, 0, 1, [section("III", "The Soul in Relation to Its Prior, to the Intellectual-Principle")]),
-    (147, 0, 1, [sub("Notes")]),
-    (148, 2, 3, [section("IV", "The Intellectual Principle and the Intellectual-Realm in Relation to the One")]),
-    (149, 21, 1, [sub("Notes")]),
-    (152, 7, 2, [section("V", "The Beginning of Multiplicity")]),
-    (152, 17, 1, [sub("Notes")]),
-    (153, 19, 2, [section("VI", "The Absolute Transcendence of the One")]),
-    (153, 28, 1, [sub("Note")]),
-    (155, 6, 2, [section("VII", "Why the Supreme Is a Triad")]),
-    (156, 9, 1, [sub("Notes")]),
-    (158, 6, 2, [section("VIII", "The Soul and the World of Nature")]),
-    (159, 0, 1, [sub("Notes")]),
-    (160, 0, 1, [section("IX", "Matter")]),
-    (160, 2, 1, [sub("Note")]),
-    (160, 24, 2, [section("X", "Soul and Body")]),
-    (161, 34, 1, [sub("Notes")]),
-    (164, 0, 1, [section("XI", "The Soul in Man")]),
-    (164, 25, 1, [sub("Notes")]),
-    (165, 21, 2, [section("XII", "The Soul After Death")]),
-    (165, 24, 1, [sub("Notes")]),
-    (167, 9, 2, [section("XIII", "Likeness to God")]),
-    (167, 19, 1, [sub("Note")]),
-    (168, 5, 2, [section("XIV", "The Vision of the Supreme")]),
-    (170, 5, 2, []),                                         # the printer's imprint
-    # Volume II
-    (1013, 0, 3, [ennead(3), tractate(1, "Fate")]),
-    (1023, 8, 2, [tractate(2, "Providence: First Treatise")]),
-    (1048, 12, 2, [tractate(3, "On Providence: Second Treatise")]),
-    (1058, 0, 2, [tractate(4, "Our Tutelary Spirit")]),
-    (1065, 11, 2, [tractate(5, "On Love")]),
-    (1079, 8, 2, [tractate(6, "The Impassivity of the Unembodied")]),
-    (1108, 20, 2, [tractate(7, "Time and Eternity")]),
-    (1131, 20, 2, [tractate(8, "Nature Contemplation and the One")]),
-    (1148, 11, 2, [tractate(9, "Detached Considerations")]),
-    (1155, 0, 3, [ennead(2), tractate(1, "On the Kosmos or On the Heavenly System")]),
-    (1166, 8, 2, [tractate(2, "The Heavenly Circuit")]),
-    (1171, 8, 2, [tractate(3, "Are the Stars Causes?")]),
-    (1190, 0, 2, [tractate(4, "Matter in Its Two Kinds")]),
-    (1208, 6, 2, [tractate(5, "On Potentiality and Actuality")]),
-    (1215, 0, 2, [tractate(6, "Quality and Form-Idea")]),
-    (1220, 16, 2, [tractate(7, "On Complete Transfusion")]),
-    (1224, 24, 2, [tractate(8, "Why Distant Objects Appear Small")]),
-    (1227, 6, 4, [tractate(9, "Against Those That Affirm the Creator of the Kosmos and the Kosmos Itself to Be Evil"),
-                  "{subtitle} [Generally Quoted as “Against the Gnostics”]"]),
-    (1257, 0, 2, ["# Note on the Order of the Tractates of the Third and Second Enneads"]),
-    (1258, 16, 1, ["## Acknowledgements"]),
-    # Volume III
-    (2013, 0, 3, [ennead(4), tractate(1, "On the Essence of the Soul (I)")]),
-    (2014, 4, 2, [tractate(2, "On the Essence of the Soul (II)")]),
-    (2019, 0, 2, [tractate(3, "Problems of the Soul (I)")]),
-    (2059, 8, 2, [tractate(4, "Problems of the Soul (II)")]),
-    (2063, 32, 2, []),                                       # a library's stamp
-    (2114, 25, 3, [tractate(5, "Problems of the Soul (III)"), "{subtitle} (Also entitled On Sight)"]),
-    (2129, 0, 2, [tractate(6, "Perception and Memory")]),
-    (2134, 4, 2, [tractate(7, "The Immortality of the Soul")]),
-    (2155, 13, 2, [tractate(8, "The Soul’s Descent into Body")]),
-    (2165, 21, 2, [tractate(9, "Are All Souls One?")]),
-    (2171, 0, 1, ["# Acknowledgement"]),
-    # Volume IV
-    (3013, 0, 3, [ennead(5), tractate(1, "The Three Initial Hypostases")]),
-    (3026, 0, 2, [tractate(2, "The Origin and Order of the Beings Following on the First")]),
-    (3028, 22, 2, [tractate(3, "The Knowing Hypostases and the Transcendent")]),
-    (3053, 19, 3, [tractate(4, "How the Secondaries Rise from the First: and on the One")]),
-    (3057, 6, 3, [tractate(5, "That the Intellectual Beings Are Not Outside the Intellectual-Principle: and on the "
-                              "Nature of the Good")]),
-    (3061, 33, 2, []),                                       # a library's stamp
-    (3073, 7, 4, [tractate(6, "That the Principle Transcending Being Has No Intellectual Act. What Being Has "
-                              "Intellection Primally and What Being Has It Secondarily")]),
-    (3079, 20, 2, [tractate(7, "Is There an Ideal Archetype of Particular Beings?")]),
-    (3083, 0, 2, [tractate(8, "On the Intellectual Beauty")]),
-    (3099, 18, 3, [tractate(9, "The Intellectual-Principle, the Ideas and the Authentic Existence")]),
-    (3113, 0, 1, ["# Acknowledgements"]),
-    # Volume V
-    (4013, 0, 3, [ennead(6), tractate(1, "On the Kinds of Being: First Treatise")]),
-    (4052, 0, 2, [tractate(2, "On the Kinds of Being: Second Treatise")]),
-    (4063, 33, 2, []),                                       # a library's stamp
-    (4080, 20, 2, [tractate(3, "On the Kinds of Being: Third Treatise")]),
-    (4118, 15, 2, [tractate(4, "On the Integral Omnipresence of the Authentic Existent (I)")]),
-    (4137, 24, 2, [tractate(5, "On the Integral Omnipresence of the Authentic Existent (II)")]),
-    (4150, 0, 2, [tractate(6, "On Numbers")]),
-    (4174, 9, 3, [tractate(7, "How the Multiplicity of the Ideal-Forms Came into Being and upon the Good")]),
-    (4224, 0, 2, [tractate(8, "On Free-Will and the Will of the One")]),
-    (4249, 16, 2, [tractate(9, "On the Good, or the One")]),
-    (4266, 0, 1, ["# Acknowledgements"]),
+    (10, 0, 1, [h(1, "Translator’s Preface")]),
+    (13, 30, 2, ["{signature} Norman Kemp Smith.", "{signature} Edinburgh, October 1929."]),
+    (23, 0, 2, [h(1, "Motto"), "{center} Baco de Verulamio", "{center} *Instauratio Magna. Praefatio.*"]),
+    (24, 0, 3, [h(1, "Dedication"), "{dedication} *To his Excellency*", "{dedication} *The Royal Minister of State*",
+                "{dedication} *Baron von Zedlitz*"]),
+    (24, 18, 3, ["{signature} Your Excellency’s", "{signature} Humble, most obedient servant,",
+                 "{signature} Immanuel Kant"]),
+    (26, 0, 1, [h(1, "Preface to First Edition")]),
+    (36, 0, 1, [h(1, "Preface to Second Edition")]),
+    (60, 0, 3, [h(1, "Introduction"), h(2, "I. ^ The Distinction between Pure and Empirical Knowledge")]),
+    (62, 26, 3, [h(2, "II. We are in Possession of Certain Modes of *a priori* Knowledge, and even the Common "
+                      "Understanding is never without them")]),
+    (64, 26, 3, [h(2, "III. Philosophy stands in need of a Science which shall determine the Possibility, the "
+                      "Principles, and the Extent of all *a priori* Knowledge")]),
+    (67, 9, 2, [h(2, "IV. ^ The Distinction between Analytic and Synthetic Judgments")]),
+    (71, 0, 2, [h(2, "V. ^ In all Theoretical Sciences of Reason Synthetic *a priori* Judgments are contained as "
+                     "Principles")]),
+    (74, 4, 1, [h(2, "VI. The General Problem of Pure Reason")]),
+    (77, 14, 2, [h(2, "VII. The Idea and Division of a Special Science, under the title “Critique of Pure "
+                      "Reason” ^")]),
+    # I. The Doctrine of Elements
+    (82, 0, 4, [h(1, "~Critique of Pure Reason", "I", "Transcendental Doctrine of Elements")]),
+    (84, 0, 5, [h(2, "~Transcendental Doctrine of Elements", "First Part", "Transcendental Aesthetic"),
+                h(3, "§ 1 ^")]),
+    (86, 14, 5, [h(3, "~The Transcendental Aesthetic", "Section I", "Space"),
+                 h(4, "§ 2 ^", "Metaphysical Exposition of this Concept")]),
+    (91, 7, 2, [h(4, "§ 3 ^", "The Transcendental Exposition of the Concept of Space")]),
+    (92, 10, 1, [h(5, "Conclusions from the above Concepts")]),
+    (95, 7, 5, [h(3, "~Transcendental Aesthetic", "Section II", "Time"),
+                h(4, "§ 4", "Metaphysical Exposition of the Concept of Time ^")]),
+    (97, 0, 2, [h(4, "§ 5 ^", "The Transcendental Exposition of the Concept of Time")]),
+    (97, 18, 2, [h(4, "§ 6 ^", "Conclusions from these Concepts")]),
+    (100, 0, 2, [h(4, "§ 7 ^", "Elucidation")]),
+    (103, 14, 2, [h(3, "§ 8 ^", "General Observations on Transcendental Aesthetic")]),
+    (111, 33, 1, [h(3, "Conclusion of the Transcendental Aesthetic")]),
+    (113, 0, 8, [h(2, "~Transcendental Doctrine of Elements", "Second Part", "Transcendental Logic"),
+                 h(3, "Introduction", "Idea of a Transcendental Logic"),
+                 h(4, "I", "Logic in General")]),
+    (116, 23, 2, [h(4, "II", "Transcendental Logic")]),
+    (118, 5, 3, [h(4, "III", "The Division of General Logic into Analytic and Dialectic")]),
+    (121, 0, 2, [h(4, "IV", "The Division of Transcendental Logic into Transcendental Analytic and Dialectic")]),
+    (123, 0, 3, [h(3, "~Transcendental Logic", "First Division", "Transcendental Analytic")]),
+    (124, 0, 2, [h(4, "Book I", "Analytic of Concepts")]),
+    (127, 0, 4, [h(5, "~Analytic of Concepts", "Chapter I",
+                   "The Clue to the Discovery of all Pure Concepts of the Understanding")]),
+    (128, 0, 4, [h(6, "~The Transcendental Clue to the Discovery of all Pure Concepts of the Understanding",
+                   "Section 1", "The Logical Employment of the Understanding")]),
+    (129, 20, 6, [h(6, "~The Clue to the Discovery of all Pure Concepts of the Understanding", "Section 2", "§ 9 ^",
+                    "The Logical Function of the Understanding in Judgments")]),
+    (134, 0, 5, [h(6, "~The Clue to the Discovery of all Pure Concepts of the Understanding", "Section 3",
+                   "The Pure Concepts of the Understanding, or Categories")]),
+    (138, 28, 1, [h(7, "§ 11 ^")]),
+    (141, 4, 1, [h(7, "§ 12")]),
+    (143, 0, 7, [h(5, "~The Analytic of Concepts ^", "Chapter II",
+                   "The Deduction of the Pure Concepts of Understanding"),
+                 h(6, "Section 1", "§ 13 ^", "The Principles of any Transcendental Deduction")]),
+    (148, 18, 3, [h(7, "§ 14 ^", "Transition to the Transcendental Deduction of the Categories")]),
+    (152, 0, 6, [h(6, "~The Deduction of the Pure Concepts of Understanding ^", "Section 2",
+                   "The *a priori* Grounds of the Possibility of Experience")]),
+    (154, 4, 1, [h(7, "Preliminary Remark")]),
+    (154, 18, 1, [h(7, "1. The Synthesis of Apprehension in Intuition")]),
+    (155, 9, 1, [h(7, "2. The Synthesis of Reproduction in Imagination")]),
+    (156, 32, 1, [h(7, "3. The Synthesis of Recognition in a Concept")]),
+    (161, 6, 2, [h(7, "4. Preliminary Explanation of the Possibility of the Categories, as Knowledge *a priori*")]),
+    (164, 0, 4, [h(6, "Section 3", "The Relation of the Understanding to Objects in General, and the Possibility "
+                                  "of knowing them *a priori*")]),
+    (174, 0, 8, [h(6, "~Deduction of the Pure Concepts of the Understanding ^", "Section 2",
+                   "Transcendental Deduction of the Pure Concepts of the Understanding"),
+                 h(7, "§ 15", "The Possibility of Combination in General")]),
+    (175, 26, 2, [h(7, "§ 16", "The Original Synthetic Unity of Apperception")]),
+    (178, 20, 3, [h(7, "§ 17", "The Principle of the Synthetic Unity of Apperception is the Supreme Principle of "
+                               "all Employment of the Understanding")]),
+    (180, 26, 2, [h(7, "§ 18", "The Objective Unity of Self-Consciousness")]),
+    (181, 16, 4, [h(7, "§ 19", "The Logical Form of all Judgments consists in the Objective Unity of the "
+                               "Apperception of the Concepts which they contain")]),
+    (183, 0, 4, [h(7, "§ 20", "All Sensible Intuitions are subject to the Categories, as Conditions under which "
+                              "alone their Manifold can come together in one Consciousness")]),
+    (183, 18, 2, [h(7, "§ 21", "Observation")]),
+    (184, 32, 3, [h(7, "§ 22", "The Category has no other Application in Knowledge than to Objects of Experience")]),
+    (186, 0, 1, [h(7, "§ 23")]),
+    (187, 6, 3, [h(7, "§ 24", "The Application of the Categories to Objects of the Senses in General")]),
+    (188, 34, 1, ["{break}"]),
+    (191, 19, 1, [h(7, "§ 25")]),
+    (193, 0, 4, [h(7, "§ 26", "Transcendental Deduction of the Universally Possible Employment in Experience of "
+                              "the Pure Concepts of the Understanding")]),
+    (196, 30, 3, [h(7, "§ 27", "Outcome of this Deduction of the Concepts of Understanding")]),
+    (198, 22, 1, [h(7, "Brief Outline of this Deduction")]),
+    (199, 0, 3, [h(4, "~Transcendental Analytic", "Book II", "The Analytic of Principles")]),
+    (200, 15, 2, [h(5, "Introduction", "Transcendental Judgment in General")]),
+    (203, 0, 5, [h(5, "~Transcendental Doctrine of Judgment", "~(or Analytic of Principles)", "Chapter I",
+                   "The Schematism of the Pure Concepts of Understanding")]),
+    (213, 0, 4, [h(5, "~Transcendental Doctrine of Judgment", "~(or Analytic of Principles)", "Chapter II",
+                   "System of all Principles of Pure Understanding")]),
+    (214, 22, 4, [h(6, "~The System of the Principles of Pure Understanding", "Section 1",
+                    "The Highest Principle of all Analytic Judgments")]),
+    (216, 29, 4, [h(6, "~The System of the Principles of Pure Understanding", "Section 2",
+                    "The Highest Principle of all Synthetic Judgments")]),
+    (219, 28, 5, [h(6, "~The System of the Principles of Pure Understanding", "Section 3",
+                    "Systematic Representation of all the Synthetic Principles of Pure Understanding")]),
+    (222, 16, 2, [h(7, "1", "Axioms of Intuition ^")]),
+    (222, 19, 1, ["{minor} Proof ^"]),
+    (226, 9, 2, [h(7, "2", "Anticipations of Perception ^")]),
+    (226, 13, 1, ["{minor} Proof ^"]),
+    (233, 21, 2, [h(7, "3", "Analogies of Experience ^")]),
+    (233, 26, 1, ["{minor} Proof ^"]),
+    (237, 21, 3, [h(8, "A", "First Analogy", "Principle of Permanence of Substance ^")]),
+    (238, 0, 0, ["{minor} Proof ^"]),
+    (243, 0, 4, [h(8, "B", "Second Analogy", "Principle of Succession in Time, in accordance with the Law of "
+                                            "Causality ^")]),
+    (243, 7, 1, ["{minor} Proof"]),
+    (258, 4, 4, [h(8, "C", "Third Analogy", "Principle of Coexistence, in accordance with the Law of Reciprocity "
+                                           "or Community")]),
+    (258, 11, 1, ["{minor} Proof"]),
+    (264, 0, 0, [h(7, "4", "The Postulates of Empirical Thought in General")]),
+    (264, 7, 1, ["{minor} *Explanation*"]),
+    (269, 5, 1, [h(8, "Refutation of Idealism")]),
+    (270, 0, 1, ["{minor} Thesis"]),
+    (270, 4, 1, ["{minor} Proof"]),
+    (277, 26, 1, [h(7, "General Note on the System of the Principles ^")]),
+    (282, 0, 5, [h(5, "~Transcendental Doctrine of Judgment", "~(Analytic of Principles)", "Chapter III",
+                   "The Ground of the Distinction of all Objects in general into Phenomena and Noumena")]),
+    (303, 0, 4, [h(5, "Appendix", "The Amphiboly of Concepts of Reflection ^",
+                   "~arising from the Confusion of the Empirical with the Transcendental Employment of "
+                   "Understanding")]),
+    (308, 11, 1, [h(6, "Note to the Amphiboly of Concepts of Reflection")]),
+    (315, 30, 1, ["{break}"]),
+    (324, 0, 6, [h(3, "~Transcendental Logic", "Second Division", "Transcendental Dialectic"),
+                 h(4, "Introduction"), h(5, "I", "Transcendental Illusion")]),
+    (327, 21, 5, [h(5, "II", "Pure Reason as the Seat of Transcendental Illusion"), h(6, "A", "Reason in General")]),
+    (330, 15, 2, [h(6, "B", "The Logical Employment of Reason")]),
+    (332, 0, 0, [h(6, "C", "The Pure Employment of Reason")]),
+    (335, 0, 3, [h(4, "~The Transcendental Dialectic", "Book I", "The Concepts of Pure Reason")]),
+    (336, 17, 4, [h(5, "~First Book of the Transcendental Dialectic", "Section 1", "The Ideas in General")]),
+    (342, 0, 4, [h(5, "~First Book of the Transcendental Dialectic", "Section 2", "The Transcendental Ideas")]),
+    (349, 20, 4, [h(5, "~First Book of the Transcendental Dialectic", "Section 3",
+                    "System of the Transcendental Ideas")]),
+    (354, 0, 3, [h(4, "~The Transcendental Dialectic", "Book II", "The Dialectical Inferences of Pure Reason")]),
+    (355, 27, 4, [h(5, "~Second Book of the Transcendental Dialectic", "Chapter I",
+                    "The Paralogisms of Pure Reason ^")]),
+    (360, 7, 1, [h(6, "First Paralogism: of Substantiality")]),
+    (360, 15, 1, [h(7, "Criticism of the First Paralogism of Pure Psychology")]),
+    (362, 0, 1, [h(6, "Second Paralogism: of Simplicity")]),
+    (362, 5, 2, [h(7, "Critique of the Second Paralogism of Transcendental Psychology")]),
+    (368, 9, 1, [h(6, "Third Paralogism: of Personality")]),
+    (368, 14, 2, [h(7, "Critique of the Third Paralogism of Transcendental Psychology")]),
+    (371, 17, 2, [h(6, "The Fourth Paralogism: of Ideality", "(in regard to Outer Relation)")]),
+    (371, 29, 2, [h(7, "Critique of the Fourth Paralogism of Transcendental Psychology")]),
+    (379, 35, 2, [h(6, "Consideration of Pure Psychology as a whole, in view of these Paralogisms")]),
+    (395, 0, 2, [h(6, "The Paralogisms of Pure Reason ^", "[as Restated in Second Edition]")]),
+    (399, 21, 2, [h(7, "Refutation of Mendelssohn’s ^ Proof of the Permanence of the Soul")]),
+    (407, 13, 2, [h(7, "Conclusion, in regard to the Solution of the Psychological Paralogism")]),
+    (408, 18, 2, [h(7, "General Note on the Transition from Rational Psychology to Cosmology")]),
+    (411, 0, 4, [h(5, "~The Transcendental Dialectic", "~Book II", "Chapter II", "The Antinomy of Pure Reason")]),
+    (415, 6, 3, [h(6, "~The Antinomy of Pure Reason", "Section 1", "System of Cosmological Ideas")]),
+    (449, 0, 2, [h(6, "~The Antinomy of Pure Reason", "Section 3", "The Interest of Reason in these Conflicts")]),
+    (457, 27, 4, [h(6, "~The Antinomy of Pure Reason", "Section 4", "The Absolute Necessity of a Solution of the "
+                                                                   "Transcendental Problems of Pure Reason")]),
+    (463, 0, 3, [h(6, "~The Antinomy of Pure Reason", "Section 5", "Sceptical Representation of the Cosmological "
+                                                                  "Questions in the Four Transcendental Ideas")]),
+    (466, 17, 4, [h(6, "~The Antinomy of Pure Reason", "Section 6", "Transcendental Idealism as the Key to the "
+                                                                   "Solution of the Cosmological Dialectic")]),
+    (470, 13, 4, [h(6, "~The Antinomy of Pure Reason", "Section 7", "Critical Solution of the Cosmological Conflict "
+                                                                   "of Reason with Itself")]),
+    (476, 27, 4, [h(6, "~The Antinomy of Pure Reason", "Section 8", "The Regulative Principle of Pure Reason in its "
+                                                                   "Application to the Cosmological Ideas")]),
+    (481, 4, 5, [h(6, "~The Antinomy of Pure Reason", "Section 9", "The Empirical Employment of the Regulative "
+                                                                  "Principle of Reason, in respect of all "
+                                                                  "Cosmological Ideas")]),
+    (482, 8, 3, [h(7, "I", "Solution of the Cosmological Idea of the Totality of the Composition of the "
+                           "Appearances of a Cosmic Whole")]),
+    (486, 0, 2, [h(7, "II", "Solution of the Cosmological Idea of the Totality of Division of a Whole given in "
+                            "Intuition")]),
+    (488, 25, 3, [h(7, "Concluding Note on the Solution of the Mathematical-transcendental Ideas, and Preliminary "
+                       "Observation on the Solution of the Dynamical-transcendental Ideas")]),
+    (491, 8, 3, [h(7, "III", "Solution of the Cosmological Idea of Totality in the Derivation of Cosmical Events "
+                             "from their Causes")]),
+    (494, 18, 2, [h(8, "Possibility of Causality through Freedom, in Harmony with the Universal Law of Natural "
+                       "Necessity")]),
+    (496, 30, 2, [h(8, "Explanation of the Cosmological Idea of Freedom in its Connection with Universal Natural "
+                       "Necessity")]),
+    (506, 23, 4, [h(7, "IV", "Solution of the Cosmological Idea of the Totality of the Dependence of Appearances as "
+                             "regards their Existence in general")]),
+    (510, 18, 1, [h(7, "Concluding Note on the whole Antinomy of Pure Reason")]),
+    (512, 0, 6, [h(5, "~Transcendental Dialectic", "~Book II", "Chapter III", "The Ideal of Pure Reason"),
+                 h(6, "Section 1", "The Ideal in General")]),
+    (514, 29, 4, [h(6, "~Chapter III", "Section 2", "The Transcendental Ideal", "(Prototypon Transcendentale)")]),
+    (522, 6, 4, [h(6, "~Chapter III", "Section 3", "The Arguments of Speculative Reason in Proof of the Existence of "
+                                                  "a Supreme Being")]),
+    (527, 23, 4, [h(6, "~Chapter III", "Section 4", "The Impossibility of an Ontological Proof of the Existence of "
+                                                   "God")]),
+    (534, 18, 4, [h(6, "~Chapter III", "Section 5", "The Impossibility of a Cosmological Proof of the Existence of "
+                                                   "God")]),
+    (541, 22, 3, [h(7, "Discovery and Explanation", "of the Dialectical Illusion in all Transcendental Proofs of the "
+                                                    "Existence of a Necessary Being")]),
+    (545, 6, 3, [h(6, "~Chapter III", "Section 6", "The Impossibility of the Physico-theological Proof")]),
+    (552, 0, 3, [h(6, "Section 7", "Critique of all Theology based upon Speculative Principles of Reason")]),
+    (559, 0, 3, [h(4, "Appendix to the Transcendental Dialectic",
+                   "The Regulative Employment of the Ideas of Pure Reason")]),
+    (576, 8, 2, [h(5, "The Final Purpose of the Natural Dialectic of Human Reason")]),
+    # II. The Doctrine of Method
+    (598, 0, 2, [h(1, "II", "Transcendental Doctrine of Method")]),
+    (600, 0, 1, [h(2, "~Transcendental Doctrine of Method", "Introduction")]),
+    (601, 10, 3, [h(2, "~Transcendental Doctrine of Method", "Chapter I", "The Discipline of Pure Reason")]),
+    (603, 25, 4, [h(3, "~Chapter I", "Section 1", "The Discipline of Pure Reason in its Dogmatic Employment")]),
+    (620, 4, 4, [h(3, "~Chapter I", "Section 2", "The Discipline of Pure Reason in respect of its Polemical "
+                                                "Employment")]),
+    (632, 22, 2, [h(4, "The Impossibility of a Sceptical Satisfaction of Pure Reason in its Internal Conflicts")]),
+    (639, 30, 4, [h(3, "~Chapter I", "Section 3", "The Discipline of Pure Reason in regard to Hypotheses")]),
+    (648, 0, 6, [h(3, "~Chapter I", "Section 4", "The Discipline of Pure Reason in regard to its Proofs")]),
+    (656, 0, 0, [h(2, "~The Transcendental Doctrine of Method", "Chapter II", "The Canon of Pure Reason")]),
+    (657, 19, 4, [h(3, "~The Canon of Pure Reason", "Section 1", "The Ultimate End of the Pure Employment of our "
+                                                                "Reason")]),
+    (662, 0, 3, [h(3, "Section 2", "The Ideal of the Highest Good, as a Determining Ground of the Ultimate End of "
+                                   "Pure Reason")]),
+    (662, 19, 3, ["{center} 1. What can I know?", "{center} 2. What ought I to do?", "{center} 3. What may I hope?"]),
+    (672, 0, 2, [h(3, "Section 3", "Opining, Knowing, and Believing")]),
+    (680, 0, 3, [h(2, "~The Transcendental Doctrine of Method", "Chapter III", "The Architectonic of Pure Reason")]),
+    (693, 0, 3, [h(2, "~The Transcendental Doctrine of Method", "Chapter IV", "The History of Pure Reason")]),
+    (698, 0, 1, [h(1, "Index")]),
 ]
 SECTIONS = {}
-# figures, each where it stood (the book has none)
 FIGURE_PLACES = []
 STRUCTURE += FIGURE_PLACES
-# the first word of a part, in capitals and small capitals, as the readings give it -> as printed in title case
 LINE_STARTS = {}
-HAND_LINES = {17: [(0, 23)], 1257: [(10, 27)]}
-# passages from hand.md set after a page's text: pages missing from the scan ("<!-- Page P:999 -->")
-AFTER_PAGE = {3013}      # PDF page: [(first line, line after)] set from hand.md
+# passages set from hand.md in place of the page's lines from the first to the one before the second (None: to the
+# page's end)
+HAND_LINES = {20: [(0, None)], 22: [(0, None)], 58: [(0, 17)], 130: [(0, 13)], 136: [(13, 37)],
+              221: [(20, 29)], 423: [(26, None)], 322: [(28, None)], 357: [(28, 35)], 358: [(0, 1)], 403: [(0, 4)], 419: [(14, 26)]}
+# passages from hand.md set after a page's text: the leaf of pp. 392-393, missing from the scan ("<!-- Page P:999 -->")
+AFTER_PAGE = {420}
 # notes the search does not find by their type: (page) -> the first words of the note's first line (None: no note)
-NOTES_AT = {16: "* These"}
+NOTES_AT = {23: "[This motto"}
 NOTE_RUN_ON = []
 # a note's later paragraph whose first line the search takes for a note of its own: (page, as read)
 NOTE_GOES_ON = []
-# a line within a note that begins with a figure ("42 miles long"), which the search takes for a note of its own
+# a line within a note that begins with a figure, which the search takes for a note of its own
 NOT_A_NOTE = []
 STANZA_BEFORE = []
 VERSE_SET_IN = []
@@ -248,13 +333,12 @@ BESIDE_FIGURE = {}
 CARRY_ON = []      # lines that carry on their paragraph, though nothing in the reading says so
 NEW_PARAGRAPH = []
 PROSE_LINES = []
-# the printer's marks at the foot of a page: the gathering's letter (B, 2C), with VOL. I or VOL. II on its first leaf;
-# a chapter's first page also has its page number there
-GATHERING_MARK = re.compile(r"(?:[IH]{1,2}[.,]?\s?[-—]{1,2}\s?[A-Z](?:\s+\d{1,3})?|VOL[.,]\s*I{1,2}\b.{0,12}|(?:\d\s?)?[A-Z]{1,2}\s?2?|[a-z] ?2|\d{1,3}(?:\s+[A-Z])?)")
-MARK = r"(?:[*°®•†‡]|\d{1,2})"   # (§ opens a section of the synopsis or the text, never a note)
+# the printer's gathering marks at the foot of a page: a letter or two, with a figure before them (2B, X, 2M)
+GATHERING_MARK = re.compile(r"(?:\d\s?)?[A-Z]{1,2}")
+MARK = r"(?:[*°®•†‡^]|\d{1,2})"
 # note lines whose superior figure the readings took for a quotation mark or dropped: (page, as read) -> as printed
 NOTE_MARKS = {}
-MARGIN = ROOT / "proofreading" / "margin-notes.md"      # (the book has none)
+MARGIN = ROOT / "proofreading" / "margin-notes.md"      # (the book has none: its margins carry the A and B pages)
 NOTE_OPEN, NOTE_CLOSE = "⟦", "⟧"
 MARGIN_AT = {}
 
@@ -275,10 +359,7 @@ def same_start(a, b):
 
 
 # section numbers neither reading has, each read on the scan: (PDF page, the next line's first words) -> number
-SECTION_AT = {(1087, "That the Intellectual Essence"): "6", (1199, "“ But, given Magnitude"): "11",
-              (1234, "And, what are we"): "6", (2065, "Souls that descend"): "6",
-              (3017, "But how and what does"): "6", (4035, "We may be told that neither"): "17",
-              (4142, "The Intellectual Beings, thus"): "6", (4256, "In what sense, then"): "6"}
+SECTION_AT = {}
 
 
 def vision_sections(p):
@@ -296,7 +377,14 @@ def vision_sections(p):
 
 
 def margin_notes():
-    return {}
+    """The A and B pages in the margins (scripts/margins.py): {PDF page: [(top, "A 123")]}, each set at the line of
+    text whose top is nearest its own."""
+    import margins
+    out = {}
+    for p, refs in margins.notes().items():
+        if p not in ANTINOMY:
+            out[p] = [(top, t) for top, t in refs if not (p == 423 and top > 3000)]    # (set in hand.md)
+    return out
 
 
 NOTE_START = re.compile(rf"^{MARK}(?!\s*[A-Z]{{3,}}[ ,‘’])(?:\s+(?=\S)|(?=[A-ZÀ-Ý“‘(”’]))")   # not an address ("46 GREEN STREET")
@@ -425,6 +513,8 @@ def hand_pages():
         m = re.fullmatch(r"<!-- Page (\d+):(\d+) -->", line.strip())
         if m:
             cur = out.setdefault((int(m.group(1)), int(m.group(2))), [])
+        elif re.fullmatch(r"<!-- Page p?\d+ -->", line.strip()) and cur is not None:
+            cur.append("\n" + line.strip() + "\n")          # a page begins within the passage
         elif line.strip() and cur is not None and not line.startswith("%"):
             cur.append(line.replace("⏎", NOTE_LINE))
     return out
@@ -762,7 +852,7 @@ def rejoin_centred(out):
                 # two lines of one sentence, each taken as centred: a paragraph
                 res.append(t + "\u0000")
                 continue
-            if re.fullmatch(r"[A-Z .\u2003—]+", t):       # a line of capitals set out on its own (pp. 75, 78)
+            if re.fullmatch(r"[A-Z .\u2003—]+", t) or t.endswith("*"):   # capitals, or italics, set out on their own
                 res.append(o)
                 continue
             if (nxt and not nxt.startswith(("{", "#", "|", "[")) and
@@ -888,6 +978,7 @@ def main():
     pending = []    # figures to set after the paragraph that runs on past them
     notes = margin_notes()
     placed = 0
+    carried = []      # marginal references on a page with no text
 
     def flush():
         nonlocal cur
@@ -923,8 +1014,15 @@ def main():
         rows = classify(p, lines, g, taken)
         # each marginal note at the line of text it is set level with: the line whose top is nearest the note's
         beside = {}
+        text_rows = [i for i in rows if rows[i][0] != "note" and rows[i][2]]
+        if carried and text_rows:
+            beside[min(text_rows)] = carried[:]
+            carried.clear()
         for top, t in notes.get(p, []):
             text_rows = [i for i in rows if rows[i][0] != "note" and rows[i][2]]
+            if not text_rows:            # a page all heading (a Part's title): beside the next page's first line
+                carried.append(t)
+                continue
             i = min(text_rows, key=lambda i: abs(rows[i][2][1] - top))
             # a note nearly always stands at a paragraph's first line: one within a line of its top is preferred
             near = [j for j in text_rows if abs(rows[j][2][1] - top) <= 75 and rows[j][3] > INDENT]

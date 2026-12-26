@@ -11,22 +11,11 @@ misprints (listed in proofreading/book-errors.md and in the note on the text).
 
 PROOFREADING = [
     # the book's misprints
-    (58, "What is now sees", "What it now sees"),
-    (71, "demands fulness of life.", "demands fulness of life,"),
-    (125, "from the Rabbalah,", "from the Kabbalah,"),
-    (164, "firmanent is,", "firmament is,"),
-    (3087, "whosedwelling", "whose dwelling"),
     # words every reading got wrong
-    (2077, "any foree", "any force"),
-    (4232, "even Being we-", "even Being we"),
-    # a section's number, garbled, left beside the number layout.py takes from Vision
-    (2110, "\n43. |\n", "\n\n"), (2155, "\nig\n", "\n\n"), (2169, "\n5. |\n", "\n\n"), (4102, "\n< 7:\n", "\n\n"),
-    (4020, "to the measured. |", "to the measured."),
-    (125, "substantially a\nQ 113", "substantially a\n"),           # the page's number and a gathering's mark
 ]
 
 
-CORRECTIONS_1927 = []      # (none: the 1902 printing is followed throughout)
+CORRECTIONS_1927 = []      # (the Enneads' name for a later printing's corrections: none here)
 
 
 # Dates in italic the readings garbled (9th as "2th" or "gtA", 10th as "loth"), each read on the scan: on its page,

@@ -172,7 +172,7 @@ def word_fixes():
     return out
 
 
-SYNOPSIS = {11, 12, 1011}   # the Contents of each volume (set from the structure, not the text)
+SYNOPSIS = set()   # (the Contents are made from the structure; the book's are skipped)
 PAGE_REF = re.compile(r"^(?P<body>.*?)[ .•«‘’:■~]*(?:^| )(?P<ref>(?:\d{1,3}|[lIxvi][lxvi]*)(?: ?[-–—~^] ?(?:\d{1,3}|[lxvi]+))?) *$", re.M)
 
 
@@ -223,8 +223,7 @@ def load():
                           lambda m: m.group(1).replace("tcl", "tel") + "æ" + m.group(2), pages[p], flags=re.I)
         pages[p] = pages[p].replace("heteræsthesicc", "heteræsthesiæ")
         # a bullet left standing before a word is an opening single mark the readings could not make out
-        if p not in SYNOPSIS:
-            pages[p] = re.sub(r"(?<![^\s(—“])• ?(?=[\w*(])", "‘", pages[p])
+        # (a bullet here is a note's mark, garbled: notes.py reads it)
         if p in SYNOPSIS:
             pages[p] = contents_line(pages[p])
         pages[p] = re.sub(r"\bde (?:r|[FT] ?)Hypno", "de l’Hypno", pages[p]).replace("rHypnotismt", "l’Hypnotisme")

@@ -2,7 +2,7 @@
 """Typeset the Anamnesis Edition as a PDF: a 6 × 9 inch book with page numbers, running heads, a contents page with
 page numbers, and every footnote and index link working inside the PDF.
 
-    python3 scripts/build_pdf.py      # reads the built EPUB, writes build/The Enneads.pdf
+    python3 scripts/build_pdf.py      # reads the built EPUB, writes build/Critique of Pure Reason.pdf
 
 Needs WeasyPrint (brew install weasyprint). It reads the EPUB rather than the OCR, so the PDF always matches the
 EPUB: run scripts/build_epub.py first.
@@ -16,8 +16,8 @@ import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-EPUB = ROOT / "build" / "The Enneads.epub"
-OUT = ROOT / "build" / "The Enneads.pdf"
+EPUB = ROOT / "build" / "Critique of Pure Reason.epub"
+OUT = ROOT / "build" / "Critique of Pure Reason.pdf"
 
 PRINT_CSS = """
 @page {
@@ -38,8 +38,10 @@ body { padding: 0; margin: 0; }
 section.chapter { page-break-before: always; }
 section.cover-page { page: cover; }
 section.front { page: front; }
-.chapter-header h1, .chapter-header .chapter-title, .part-header.solo .part-title { string-set: chapter content(); bookmark-level: 1; }
-h2, h3, h4 { bookmark-level: none; }
+.chapter-header .h-title { string-set: chapter attr(data-run); bookmark-level: 1; }
+.hgroup h2.h-title { bookmark-level: 2; }
+h3, h4, h5, h6 { bookmark-level: none; }
+h2.footnotes-heading, h2.idx-letter { bookmark-level: none; }
 .cover-page img { display: block; width: 6in; height: 9in; object-fit: cover; }
 .frontispiece-page { page-break-before: always; text-align: center; }
 .frontispiece-page img { display: block; margin: 0.2in auto 0.15in auto; max-height: 6.3in; max-width: 100%; width: auto; }
@@ -109,9 +111,9 @@ def main():
     css = (oebps / "style.css").read_text(encoding="utf-8")
     doc = f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"/>
-<title>The Enneads</title>
-<meta name="author" content="Plotinus"/>
-<meta name="description" content="The Gifford Lectures, 1917–1918; first edition (1918), both volumes, Anamnesis Edition"/>
+<title>Critique of Pure Reason</title>
+<meta name="author" content="Immanuel Kant"/>
+<meta name="description" content="Translated by Norman Kemp Smith (1929), Anamnesis Edition"/>
 <style>{css}</style><style>{PRINT_CSS}</style></head>
 <body>
 {chr(10).join(sections)}

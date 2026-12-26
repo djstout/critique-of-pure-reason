@@ -472,6 +472,9 @@ def main():
     text, nfrench = french.accents(text)
     # a side heading's italics run on into the first word of its paragraph, which leans as the heading does: closed
     text = re.sub(r"^(### \*[^*\n]+)\n([^*\s]+)\* ", r"\1*\n\2 ", text, flags=re.M)
+    text = re.sub(r"^((?:#{1,8} |\{minor\} )[^\n]*\*[^*\n]+)\n([^*\s]+)\* ",
+                  lambda m: m.group(1) + "*\n" + m.group(2) + " " if m.group(1).count("*") % 2 else m.group(0),
+                  text, flags=re.M)
     # a tag set by hand in a table that an italic phrase ran into (<*i*>i.*e*.</*i*>): the tag whole again, and no
     # slant italics inside italics set by hand
     text = re.sub(r"<(/?)\*(i|b|sup|sub)\*>", r"<\1\2>", text)

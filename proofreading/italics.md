@@ -4,10 +4,11 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 
 | PDF | phrase | found | mark |
 |---|---|---|---|
-| 10 | Commentary to Kant’s ‘Critique of Pure Reason’ Owing |  |  |
+| 10 | Commentary to Kant’s ‘Critique of Pure Reason’ Owing |  | drop |
 | 10 | Critique |  |  |
 | 10 | Critique |  |  |
 | 10 | Critique |  |  |
+| 10 | Commentary to Kant’s ‘Critique of Pure Reason |  | keep |
 | 11 | Critique |  |  |
 | 11 | Critique |  |  |
 | 11 | The Transcendental Deduction of the Categories |  |  |
@@ -1219,7 +1220,7 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 211 | phaenomenon |  |  |
 | 211 | realitas phaenomenon |  |  |
 | 211 | substantia phaenomenon |  |  |
-| 211 | necessitas phaenomenon, ‘etc |  |  |
+| 211 | necessitas phaenomenon, ‘etc | not found |  |
 | 211 | as they are |  |  |
 | 211 | as they appear |  |  |
 | 211 | et perdurabile rerum |  |  |

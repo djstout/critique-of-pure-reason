@@ -11,7 +11,7 @@ release, raise EDITION, rebuild, commit and push, then run this.
 It rebuilds the EPUB, the PDF and the Kindle MOBI, runs check_epub.py and EPUBCheck, and stops if anything fails, if
 the tag exists already, or if the working tree differs from what is committed and
 pushed (the release is tagged at the pushed main). Then it attaches the files under the names the README's download
-links use (The.Enneads.epub, The.Enneads.pdf, The.Enneads.mobi).
+links use (Critique.of.Pure.Reason.epub, .pdf and .mobi).
 
 The notes file is the release description, in Markdown. Its "Files" list should give the PDF's page count, which this
 script prints.
@@ -30,8 +30,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 BUILD = ROOT / "build"
-NAME = "The Enneads"            # build/NAME.epub
-ASSET = "The.Enneads"          # the file names on the release
+NAME = "Critique of Pure Reason"  # build/NAME.epub
+ASSET = "Critique.of.Pure.Reason"  # the file names on the release
 STEPS = []                              # scripts that write committed files, run after the EPUB is built
 WORKLISTS = []                          # proofreading lists whose disagreements must be at zero
 EXTRA = []                      # further build files attached to the release, by extension

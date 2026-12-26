@@ -321,7 +321,7 @@ HAND_LINES = {20: [(0, None)], 22: [(0, None)], 58: [(0, 17)], 130: [(0, 13)], 1
 # passages from hand.md set after a page's text: the leaf of pp. 392-393, missing from the scan ("<!-- Page P:999 -->")
 AFTER_PAGE = {420}
 # notes the search does not find by their type: (page) -> the first words of the note's first line (None: no note)
-NOTES_AT = {23: "^ [This motto", 144: "1 [Gelegenheits", 313: "1 [Grille", 68: "^ [mir added", 102: "^ [subsistierend", 400: "• Some philosophers", 492: "“[Willkür", 518: "“[eigentliche"}
+NOTES_AT = {23: "^ [This motto", 211: "1 [In the text", 58: "1 [This is the table", 144: "1 [Gelegenheits", 313: "1 [Grille", 68: "^ [mir added", 102: "^ [subsistierend", 400: "• Some philosophers", 492: "“[Willkür", 518: "“[eigentliche"}
 NOTE_RUN_ON = []
 # a note's later paragraph whose first line the search takes for a note of its own: (page, as read)
 NOTE_GOES_ON = []

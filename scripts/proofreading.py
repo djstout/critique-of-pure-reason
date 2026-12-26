@@ -165,6 +165,8 @@ PROOFREADING = [
     (640, '1 [leere Hirmgespansie.', '7 [leere Hirngespinste.]'),
     (684, '^ [fehlerfreien.] ^ [Reading, with Rosenkrcinz, welches for welche ^', '1 [fehlerfreien.] 2 [Reading, with Rosenkranz, welches for welche.]'),
     (357, "displeasure ^), if added? to", "displeasure{^1}), if added{^2} to"),
+    (58, "‘[This is the table of contents in A.", "1 [This is the table of contents in A."),
+    (211, "[* In the text the words", "1 [In the text the words"),
     (77, "” [End of the new sections added in B.] 2 (Heading", "1 [End of the new sections added in B.] 2 [Heading"),
 ]
 

@@ -272,7 +272,7 @@ QUOTE_FIX = [
     (r"Reflection" + M + r" “\(reflexio", r"Reflection\1 (reflexio"),
     # misreadings of words broken at a line end, which word-fixes.tsv cannot reach before the lines are joined
     (r"\badvence\b", "advance"), (r"\bcompletelyadequate\b", "completely adequate"),
-    (r"\bprincipleto\b", "principle to"), (r"intużtion", "intuition"),
+    (r"\bprincipleto\b", "principle to"), (r"intużtion", "intuition"), (r"Reason’ Owing", "Reason.’ Owing"),
 ]
 
 

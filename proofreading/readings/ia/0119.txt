@@ -1,0 +1,44 @@
+B 84
+A 60
+B 85
+98 KANT’S CRITIQUE OF PURE REASON
+general test of the truth of such content. A sufficient and at the
+same time general criterion of truth cannot possibly be given.
+Since we have already entitled the content of knowledge its
+matter, we must be prepared to recognise that of the truth
+of knowledge, so far as its matter is concerned, no general
+criterion can be demanded. Such a criterion would by its
+very nature be self-contradictory.
+But, on the other hand, as regards knowledge in respect
+of its mere form (leaving aside all content), it is evident that
+logic, in so far as it expounds the universal and necessary
+rules of the understanding, must in these rules furnish criteria
+of truth. Whatever contradicts these rules is false. For the
+understanding would thereby be made to contradict its own
+general rules of thought, and so to contradict itself. These
+criteria, however, concern only the form of truth, that is, of
+thought in general; and in so far they are quite correct, but
+are not by themselves sufficient. For although our knowledge
+may be in complete accordance with logical demands, that is,
+may not contradict itself, it is still possible that it may be in
+contradiction with its object. The purely logical criterion of
+truth, namely, the agreement of knowledge with the general
+and formal laws of the understanding and reason, is a conditio
+sine qua non, and is therefore the negative condition of all
+truth. But further than this logic cannot go. It has no test for
+the discovery of such error as concerns not the form but the
+content.
+General logic resolves the whole formal procedure of the
+understanding and reason into its elements, and exhibits them
+as principles of all logical examination of our knowledge.
+This part of logic, which may therefore be entitled analytic,
+yields what is at least the negative test of truth. Its rules
+must be applied in the examination and appraising of the
+form of all knowledge before we proceed to determine whether
+their content contains positive truth in respect to their object.
+But since the mere form of knowledge, however completely
+it may be in agreement with logical laws, is far from being
+sufficient to determine the material (objective) truth of know-
+ledge, no one can venture with the help of logic alone to
+judge regarding objects, or to make any assertion. We must
+first, independently of logic, obtain reliable information; only

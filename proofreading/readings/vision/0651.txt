@@ -1,0 +1,42 @@
+624 KANT'S CRITIQUE OF PURE REASON
+and if these principles have their source in reason alone,
+the demand is one which can never be met. And there is
+thus no need for us to concern ourselves with the particular
+nature and with the refutation of each and every ground-
+less illusion; at the tribunal of a critical reason, which insists
+upon laws, this entire dialectic, so inexhaustible in its artifices,
+can be disposed of in bulk.
+The second peculiarity of transcendental proofs is that
+only one proof can be found for each transcendental proposi-
+tion. If I am inferring not from concepts but from the intuition
+which corresponds to a concept, be it a pure intuition as in
+mathematics, or an empirical intuition as in natural science,
+the intuition which serves as the basis of the inference supplies
+me with manifold material for synthetic propositions, material
+which I can connect in more than one way, so that, as it is
+permissible for me to start from more than one point, 1 can
+arrive at the same proposition by different paths.
+In the case of transcendental propositions, however, we
+start always from one concept only, and assert the synthetic
+condition of the possibility of the object in accordance with
+this concept. Since outside this concept there is nothing
+further through which the object could be determined, there
+B 816/
+can therefore be only one ground of proof. The proof can
+contain nothing more than the determination of an object in
+general in accordance with this one single concept. In the
+Transcendental Analytic, for instance, we derived the prin-
+ciple that everything which happens has a cause, from the
+condition under which alone a concept of happening in genera!
+is objectively possible—namely, by showing that the determina-
+tion of an event in time, and therefore the event as belonging
+to experience, would be impossible save as standing under such
+a dynamical rule. This is the sole possible ground of proof; for
+the event, in being represented, has objective validity, that is,
+truth, only in so far as an object is determined for the concept
+by means of the law of causality. Other proofs of this principle
+have, indeed, been attempted, for instance, from the con-
+tingency [of that which happens]. But on examining this
+argument, we can discover no mark of contingency save only
+the happening, that is, the existence of the object preceded
+by its non-existence, and thus are brought back to the same

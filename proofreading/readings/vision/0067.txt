@@ -1,0 +1,40 @@
+48
+KANT'S CRITIQUE OF PURE REASON
+progresses in an assured and useful fashion, reason is so far
+misled as surreptitiously to introduce, without itself being
+aware of so doing, assertions of an entirely different order, in
+which it attaches to given concepts others completely foreign
+to them, and moreover attaches them a priori.! And yet it is
+not known how reason can be in position to do this. Such a
+question is never so much as thought of. I shall therefore
+at once proceed to deal with the difference between these two
+kinds of knowledge.
+SIV. THE DISTINCTION BETWEEN ANALYTIC AND
+SYNTHETIC JUDGMENTS
+In all judgments in which the relation of a subject to the
+predicate is thought (1 take into consideration affirmative
+judgments only, the subsequent* application to negative judg-
+ments being easily made), this relation is possible in two
+different ways. Either the predicate B belongs to the subject
+A, as something which is (covertly) contained in this concept
+A; or B lies outside the concept A, although it does indeed
+stand in connection with it. In the one case I entitle the judg-
+Ay ment analytic, in the other synthetic. Analytic judgments
+(affirmative) are therefore those in which the connection of the
+predicate with the subject is thought through identity; those
+in which this connection is thought without identity should
+Bır be entitled synthetic. The former, as adding nothing through
+the predicate to the concept of the subject, but merely break-
+ing it up into those constituent concepts that have all along
+been thought in it, although confusedly, can also be entitled
+explicative. The latter, on the other hand, add to the concept
+of the subject a predicate which has not been in any wise thought
+in it, and which no analysis could possibly extract from it; and
+they may therefore be entitled ampliative. If I say, for instance,
+"All bodies are extended', this is an analytic judgment. For I
+do not require to go beyond the concept which I connect with
+'body'" in order to find extension as bound up with it. Io
+1 [In A: attaches a priori to given concepts others completely foreign to
+them.]
+* [In A: This question.] ["IV" added in B.] [nachher added in B.]
+" [In A: outside the concept which I connect with the word body.]

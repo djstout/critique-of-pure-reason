@@ -1,0 +1,44 @@
+B 386
+A 330
+B 387
+320 KANT’S CRITIQUE OF PURE REASON
+reason that they are only ideas, this is not by any means to be
+taken as signifying that they are superfluous and void. For
+even if they cannot determine any object, they may yet, in a
+fundamental and unobserved fashion, be of service to the
+understanding as a canon for its extended and consistent em-
+ployment. The understanding does not thereby obtain more
+knowledge of any object than it would have by means of its
+own concepts, but for the acquiring of such knowledge it
+receives better and more extensive guidance. Further—what
+we need here no more than mention—concepts of reason may
+perhaps make possible a transition from the concepts of
+nature to the practical concepts, and in that way may give
+support to the moral ideas themselves, bringing them into
+connection with the speculative knowledge of reason. As to
+all this, we must await explanation in the sequel.
+In accordance with our plan we leave aside the practical
+ideas, and consider reason only in its speculative, or rather,
+restricting ourselves still further, only in its transcendental
+employment. Here we must follow the path that we have
+taken in the deduction of the categories; we must consider
+the logical form of knowledge through reason, to see whether
+perhaps reason may not thereby be likewise a source of con-
+cepts which enable us to regard objects in themselves as deter-
+mined synthetically 2 przorz, in relation to one or other of the
+functions of reason.
+Reason, considered as the faculty of a certain logical form
+of knowledge, is the faculty of inferring, z.e. judging medi-
+ately (by the subsumption of the condition of a possible judg-
+ment under the condition of a given judgment). The given
+judgment is the universal rule (major premiss). The subsump-
+tion of the condition of another possible judgment under the
+condition of the rule is the minor premiss. The actual judg-
+ment which applies the assertion of the rule to! the subsumed
+case is the conclusion. The rule states something universally,
+subject to a certain condition. The condition of the rule is
+found to be fulfilled in an actual case. What has been asserted
+to be universally valid under that condition is therefore to be
+regarded as valid also in the actual case, which involves that
+condition. It is very evident, therefore, that reason arrives at
+1 (Reading, with 4th edition, sx for in.]

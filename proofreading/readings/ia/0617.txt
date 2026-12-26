@@ -1,0 +1,41 @@
+590 KANT’S CRITIQUE OF PURE REASON
+In the Analytic I have indeed introduced some axioms of in-
+tuition into the table of the principles of pure understanding;
+but the principle! there applied is not itself an axiom, but
+serves only to specify the principle? of the possibility of axioms
+in general, and is itself no more than a principle? derived from
+concepts. For the possibility of mathematics must itself be
+demonstrated in transcendental philosophy. Philosophy has
+therefore no axioms, and may never prescribe its a priori
+2
+to establishing its authority in their regard by a thorough
+deduction.
+3. Demonstrations.—An apodeictic proof can be called a
+demonstration, only in so far as it is intuitive. Experience
+teaches us what is, but does not teach us that it could not
+be other than what it is. Consequently, no empirical grounds
+of proof can ever amount to apodeictic proof. Even from a
+priort concepts, as employed in discursive knowledge, there
+can never arise intuitive certainty, that is, [demonstrative]
+evidence, however apodeictically certain the judgment may
+otherwise be. Mathematics alone, therefore, contains demon-
+strations, since it derives its knowledge not from concepts
+but from the construction of them, that is, from intuition,
+which can be given a priori in accordance with the concepts.
+Even the method of algebra with its equations, from which
+the correct answer, together with its proof, is deduced by re-
+duction, is not indeed geometrical in nature, but is still con-
+structive in a way characteristic of the science.* The concepts
+attached to the symbols, especially concerning the relations
+of magnitudes, are presented in intuition; and this method,
+in addition to its heuristic advantages, secures all inferences
+against error by setting each one before our eyes. While
+philosophical knowledge must do without this advantage,
+inasmuch as it has always to consider the universal i”
+abstracto (by means of concepts), mathematics can consider
+the universal 2% concreto (in the single intuition) and yet at the
+same time through pure a@ priorz representation, whereby all
+errors are at once made evident. I should therefore prefer to
+1 [Grundsats.] 4 [Prinsipium.]
+3 (charakteristische Konstruction. The meaning in which Kant uses this phrase
+is doubtful. It might also be translated ‘construction by means of symbols’.]

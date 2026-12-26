@@ -1,0 +1,43 @@
+A 791
+B 819
+626 KANT’S CRITIQUE OF PURE REASON
+various sciences would seem to be this. When the grounds
+from which this or that knowledge has to be derived are too
+numerous or too deeply concealed, we try whether we may not
+arrive at the knowledge in question through its consequences.
+Now this modus ponens, that is, the inference to the truth of an
+assertion from the truth of its consequences, is only permissible.
+when all its possible consequences are [known to be] true; for
+in that case there is only one possible ground for this being
+so, and that ground must also be true. But this procedure
+is impracticable; to discover all possible consequences of
+any given proposition exceeds our powers. None the less this
+mode of reasoning is resorted to, although indeed with a cer-
+tain special modification, when we endeavour to prove some-
+thing merely as an hypothesis. The modification made is that
+we admit the conclusion as holding according to analogy,
+namely, on the ground that if all the many consequences
+examined by us agree with an assumed ground, all other
+possible consequences will also agree with it. But from the
+nature of the argument, it is obvious that an hypothesis can
+never, on such evidence, be transformed into demonstrated
+truth. The modus tollens of reasoning, which proceeds from
+consequences to their grounds, is not only a quite rigorous but
+also an extremely easy mode of proof. For if even a single false
+consequence can be drawn from a proposition, the proposition
+is itself false. Instead, then, as in an ostensive proof, of re-
+viewing the whole series of grounds that can lead us to the
+truth of a proposition, by means of a complete insight into its
+possibility, we require only to show that a single one of the
+consequences resulting from its opposite is false, in order to
+prove that this opposite is itself false, and that the proposition
+which we had to prove is therefore true.
+The apagogic method of proof is, however, permissible
+only in those sciences where it is impossible mistakenly to
+substitute what is subjective in our representations for what is
+objective, that is, for the knowledge of that which is in the
+object. Where such substitution tends to occur, it must often
+happen that the opposite of a given proposition contradicts
+only the subjective conditions of thought, and not the object,
+or that the two propositions contradict each other only under
+a subjective condition which is falsely treated as being object-

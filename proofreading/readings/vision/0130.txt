@@ -1,0 +1,48 @@
+II
+Quality
+Affirmative
+Negative
+Infinite
+TABLE OF JUDGMENTS
+I
+Quantity of Judgments
+Universal
+Particular
+Singular
+•
+107
+III
+Relation
+Categorical
+Hypothetical
+Disjunctive
+IV
+Modality
+Problematic
+Assertoric
+Apodeictic
+As this division appears to depart in some, though not in B g6
+any essential respects, from the technical distinctions ordin-
+arily recognised by logicians, the following observations may A 71
+serve to guard against any possible misunderstanding.
+1. Logicians are justified in saying that, in the employ-
+ment of judgments in syllogisms, singular judgments can
+be treated like those that are universal. For, since they
+have no extension at all, the predicate cannot relate to part
+only of that which is contained in the concept of the subject,
+and be excluded from the rest. The predicate is valid of that
+concept, without any such exception, just as if it were a
+general concept and had an extension to the whole of which
+the predicate applied. If, on the other hand, we compare a
+singular with a general judgment, merely as knowledge, in
+respect of quantity, the singular stands to the universal as
+unity to infinity, and is therefore in itself essentially different
+from the universal. If, therefore, we estimate a singular judg-
+ment (judicium singulare), not only according to its own inner
+validity, but as knowledge in general, according to its quantity
+in comparison with other knowledge, it is certainly different
+from general judgments (judicia communia), and in a com-
+plete table of the moments of thought in general deserves a
+separate place—though not, indeed, in a logic limited to the
+use of judgments in reference to each other.
+B 97

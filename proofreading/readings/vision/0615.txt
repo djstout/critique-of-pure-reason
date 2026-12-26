@@ -1,0 +1,42 @@
+588 KANT'S CRITIQUE OF PURE REASON
+cepts, originally framed by the mind itself; and that while the
+former can be obtained only by analysis (the completeness of
+which is never apodeictically certain), the latter are produced
+synthetically. Whereas, therefore, mathematical definitions
+make their concepts, in philosophical definitions concepts are
+only explained. From this it follows:
+(a) That in philosophy we must not imitate mathematics
+by beginning with definitions, unless it be by way simply of
+experiment. For since the definitions are analyses of given
+concepts, they presuppose the prior presence of the concepts,
+although in a confused state; and the incomplete exposition
+must precede the complete. Consequently, we can infer a good
+deal from a few characteristics, derived from an incomplete
+analysis, without having yet reached the complete exposition,
+A 739) that is, the definition. In short, the definition in all its precision
+and clarity ought, in philosophy, to come rather at the end
+than at the beginning of our enquiries." In mathematics, on
+the other hand, we have no concept whatsoever prior to the
+definition, through which the concept itself is first given. For
+this reason mathematical science must always begin, and it can
+always begin, with the definition.
+(b) That mathematical definitions can never be in error.
+For since the concept is first given through the definition, it
+includes nothing except precisely what the definition intends
+should be understood byit. But although nothing incorrect can
+be introduced into its content, there may sometimes, though
+rarely, be a defect in the form in which it is clothed, namely as
+regards precision. Thus the common explanation of the circle
+that it is a curved line every point in which is equidistant
+• Philosophy is full of faulty definitions, especially of definitions
+which, while indeed containing some of the elements required, are
+yet not complete. If we could make no use of a concept till we
+had defined it, all philosophy would be in a pitiable plight. But
+since a good and safe use can still be made of the elements obtained
+by analysis so far as they go, defective definitions, that is, propositions
+which are properly not definitions, but are yet true, and are therefore
+approximations to definitions, can be employed with great advantage.
+In mathematics definition belongs ad esse, in philosophy ad melius
+esse. It is desirable to attain an adequate definition, but often very
+difficult. The jurists are still without a definition of their concept of
+right.

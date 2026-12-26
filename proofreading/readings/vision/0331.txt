@@ -1,0 +1,44 @@
+304
+KANT'S CRITIQUE OF PURE REASON
+ment is needed to yield the conclusion, it is to be entitled an
+inference of the reason.' In the proposition: "All men are
+mortal"., there are already contained the propositions: "some
+men are mortal", "some mortal beings are men", "nothing
+A 304 that is not mortal is a man"; and these are therefore immediate
+conclusions from it. On the other hand, the proposition: "All
+learned beings are mortal", is not contained in the funda-
+mental judgment (for the concept of learned beings does not
+occur in it at all), and it can only be inferred from it by means
+of a mediating judgment.
+In every syllogism I first think a rule (the major premiss)
+through the understanding. Secondly, I subsume something
+known under the condition of the rule by means of judgment?
+(the minor premiss). Finally, what is thereby known I deter-
+В 3бт
+mine through the predicate of the rule, and so a priori through
+reason (the conclusion). The relation, therefore, which the
+major premiss, as the rule, represents between what is known
+and its condition is the ground of the different kinds of syllo-
+gism. Consequently, syllogisms, like judgments, are of three
+kinds, according to the different ways in which, in the under-
+standing, they express the relation of what is knowns; they
+are either categorical, hypothetical, or disjunctive.
+If, as generally happens, the judgment that forms the con-
+clusion is set as a problem—to see whether it does not follow
+from judgments already given, and through which a quite
+different object is thought—I look in the understanding for the
+assertion of this conclusion, to discover whether it is not there
+found to stand under certain conditions according to a uni-
+A305 versal rule. If I find such a condition, and if the object of the
+conclusion can be subsumed under the given condition, then
+the conclusion is deduced from the rule, which is also valid for
+other objects of knowledge. From this we see that in inference
+reason endeavours to reduce the varied and manifold know-
+ledge obtained through the understanding to the smallest
+number of principles (universal conditions) and thereby to
+achieve in it the highest possible unity.
+* [Vernunftschluss, here distinguished from Verstandesschluss, is Kant's
+usual term for 'syllogism', and is so translated in other passages as, e.g., in the
+next paragraph.]
+"[Urteilskraft]
+" [des Erkenntnisses.]

@@ -1,0 +1,46 @@
+A 604
+B 632
+A 605
+B 633
+}
+508 KANT’S CRITIQUE OF PURE REASON
+idea was therefore used only for the more definite knowledge
+of that necessary being, of the necessary existence of which
+we were already convinced, or persuaded, on other grounds.
+This natural procedure of reason was, however, concealed
+from view, and instead of ending with this concept, the attempt
+was made to begin with it, and so to deduce from it that
+necessity of existence which it was only fitted to supplement.
+Thus arose the unfortunate ontological proof, which yields
+satisfaction neither to the natural and healthy understanding
+nor to the more academic demands of strict proof.
+The cosmological proof, which we are now about to ex-
+amine, retains the connection of absolute necessity with the
+highest reality, but instead of reasoning, like the former proof,
+from the highest reality to necessity of existence, it reasons
+from the previously given unconditioned necessity of some
+being to the unlimited reality of that being. It thus enters upon
+a course of reasoning which, whether rational or only pseudo-
+rational, is at any rate natural, and the most convincing not
+only for common sense but even for speculative understand-
+ing. It also sketches the first outline of all the proofs in natural
+theology, an outline which has always been and always will
+be followed, however much embellished and disguised by
+superfluous additions. This proof, termed by Leibniz the proof
+a contingentia mundi, we shall now proceed to expound and
+examine.
+It runs thus: If anything exists, an absolutely necessary
+being must also exist. Now I, at least, exist. Therefore an
+absolutely necessary being exists. The minor premiss contains
+an experience, the major premiss the inference from there
+being any experience at all to the existence of the necessary.*
+The proof therefore really begins with experience, and is not
+wholly a priori or ontological. For this reason, and because
+the object of all possible experience is called the world, it is en-
+titled the cosmological proof. Since, in dealing with the objects -
+@ This inference is too well known to require detailed state-
+ment. It depends on the supposedly transcendental law of natural
+causality: that everything contingent has a cause, which, if itself
+contingent, must likewise have a cause, till the series of subordinate
+causes ends with an absolutely necessary cause, without which it
+would have no completeness.

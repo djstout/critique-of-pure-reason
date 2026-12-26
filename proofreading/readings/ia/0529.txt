@@ -1,0 +1,43 @@
+A 595
+B 623
+soz KANT’S CRITIQUE OF PURE REASON
+declare that three angles are absolutely necessary, but that,
+under the condition that there is a triangle (that is, that a tri-
+angle is given), three angles will necessarily be found in it. So
+great, indeed, is the deluding influence exercised by this logi-
+cal necessity that, by the simple device of forming an a@ priori
+concept of a thing in such a manner as to include existence
+within the scope of its meaning, we have supposed ourselves
+to have justified the conclusion that because existence neces-
+sarily belongs to the object of this concept—always under the
+condition that we posit the thing as given (as existing)—-we are
+also of necessity, in accordance with the law of identity, re-
+quired to posit the existence of its object, and that this being
+is therefore itself absolutely necessary—and this, to repeat, for
+the reason that the existence of this being has already been
+thought in a concept which is assumed arbitrarily and on con-
+dition that we posit its object.
+If, in an identical proposition, I reject the predicate while
+retaining the subject, contradiction results; and | therefore say
+that the former belongs necessarily to the latter. But if we
+reject subject and predicate alike, there is no contradiction;
+for nothing is then left that can be contradicted. To posit a
+triangle, and yet to reject its three angles, is self-contradictory;
+but there is no contradiction in rejecting the triangle together
+with its three angles. The same holds true of the concept of an
+absolutely necessary being. If its existence is rejected, we re-
+ject the thing itself with all its predicates; and no question of
+contradiction can then arise. There is nothing outside it that
+would then be contradicted, since the necessity of the thing
+is not supposed to be derived from anything external; nor is
+there anything internal that would be contradicted, since in
+rejecting the thing itself we have at the same time rejected all
+its internal properties. ‘God is omnipotent’ is a necessary
+judgment. The omnipotence cannot be rejected if we posit a
+Deity, that is, an infinite being; for the two concepts are
+identical. But if we say, ‘There is no God’, neither the omni-
+potence nor any other of its predicates is given; they are one
+and all rejected together with the subject, and there is there-
+fore not the least contradiction in such a judgment.
+We have thus seen that if the predicate of a judgment is
+rejected together with the subject, no internal contradiction

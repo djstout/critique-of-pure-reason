@@ -1,0 +1,44 @@
+THE DISCIPLINE OF PURE REASON 579
+ties not already contained in these concepts. Now let the geo-
+metrician take up these questions. He at once begins by con-
+structing a triangle. Since he knows that the sum of two right
+angles is exactly equal to the sum of all the adjacent angles
+which can be constructed from a single point on a straight line,
+he prolongs one side of his triangle and obtains two adjacent
+angles, which together are equal to two right angles. He then
+divides the external angle by drawing a line parallel to the
+opposite side of the triangle, and observes that he has thus ob-
+tained an external adjacent angle which is equal to an internal
+angle—and so on. In this fashion, through a chain of in-
+ferences guided throughout by intuition, he arrives at a fully
+evident and universally valid solution of the problem.
+But mathematics does not only construct magnitudes
+(guania) as in geometry; it also constructs magnitude as such
+(quaniitas), as in algebra In this it abstracts completely from
+the properties of the object that is to be thought in terms of
+such a concept of magnitude. It then chooses a certain nota-
+tion for all constructions of magnitude as such (numbers),}
+that is, for addition, subtraction, extraction of roots, etc. Once
+it has distinguished in the universal concept of magnitudes the
+different relations in which the magnitudes may stand, it ex-
+hibits in intuition, in accordance with certain universal rules,
+all the various operations through which the quantities are
+produced and modified. When, for instance, one quantity is to
+be divided by another, their symbols are placed together, in
+accordance with the sign for division, and similarly in the other
+processes; and thus in algebra by means of asymbolic construc-
+tion, just as in geometry by means of an ostensive construction
+(the geometrical construction of the objects themselves), we
+succeed in arriving at results which discursive knowledge
+could never have reached by means of mere concepts.
+Now what can be the reason of this radical difference in
+the fortunes of the philosopher and the mathematician, both
+of whom practise the art of reason, the one making his way by
+means of concepts, the other by means of intuitions which he
+evident from what has been said above, in ourexposition of the
+1 [Reading, with Hartenstein and Erdmann (Zah/en), als... Wurseln usw,
+for (Zahlen, als... Subtraktion usw).]
+A717
+B 745
+A 718
+B 746

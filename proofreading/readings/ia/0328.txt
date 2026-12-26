@@ -1,0 +1,44 @@
+TRANSCENDENTAL DIALECTIC 301
+which it does not borrow either from the senses or from the
+understanding. The former faculty has long since been defined
+by logicians as the faculty of making mediate inferences (in dis-
+tinction from immediate inferences, consequentits immediatis),
+but thenature of the other faculty, which itself gives birth to con-
+cepts, is not to be understood from this definition. Now since
+we are here presented with a division of reason into a logical
+and a transcendental faculty, we are constrained to seek for a
+higher concept of this source of knowledge which includes
+both concepts as subordinate to itself. Following the analogy
+of concepts of understanding, we may expect that the logical
+concept will provide the key to the transcendental, and that
+the table of the functions of the former will at once give us the
+genealogical tree of the concepts of reason.
+In the first part of our transcendental logic we treated the
+understanding as being the faculty of rules; reason we shall
+here distinguish from understanding by entitling it the faculty
+of principles.
+The term ‘principle’ is ambiguous, and commonly sig-
+nifies any knowledge which can be used as a principle,
+although in itself, and as regards its proper origin, it is no
+principle. Every universal proposition, even one derived from
+experience, through induction, can serve as major premiss in
+a syllogism; but it is not therefore itself a principle. The
+mathematical axioms (e.g. that there can only be one straight
+line between two points) are instances of universal a priori
+knowledge, and are therefore rightly called principles, rela-
+tively to the cases which can be subsumed under them. But I
+cannot therefore say that I apprehend this property of straight
+lines in general and in itself, from principles; I apprehend it
+only in pure intuition.
+Knowledge from principles is, therefore, that knowledge
+alone in which I apprehend the particular in the universal
+through concepts. Thus every syllogism is a mode of deducing
+knowledge from a principle. For the major premiss always
+gives a concept through which everything that is subsumed
+under the concept as under a condition is known from the con-
+cept according to a principle. Now since any universal know-
+ledge can serve as major premiss in a syllogism, and since the
+understanding presents us with universal a priori propositions
+B 356
+A 300
+B 357

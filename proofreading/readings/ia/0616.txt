@@ -1,0 +1,42 @@
+THE DISCIPLINE OF PURE REASON 589
+A 732
+from one and the same point (the centre), has the defect that {5 H
+the determination, curved, is introduced unnecessarily. For
+there must be a particular theorem, deduced from the de-
+finition and easily capable of proof, namely, that if all points
+in a line are equidistant from one and the same point, the line
+is curved (no part of it straight). Analytic definitions, on the
+other hand, may err in many ways, either through introducing
+characteristics which do not really belong to the concept, or by
+lacking that completeness which is the essential feature of a
+definition. The latter defect is due to the fact that we can never
+be quite certain of the completeness of the analysis. For these
+reasons the mathematical method of definition does not admit
+of imitation in philosophy.
+2. Axioms.—These, in so far as they are immediately
+certain, are synthetic a priori principles. Now one concept
+cannot be combined with another synthetically and also at the
+same time immediately, since, to be able to pass beyond either
+concept, a third something is required to mediate our know-
+ledge. Accordingly, since philosophy is simply what reason
+knows by means of concepts, no principle deserving the name
+of an axiom is to be found in it. Mathematics, on the other
+hand, can have axioms, since by means of the construction of
+concepts in the intuition of the object it can combine the pre-
+dicates of the object both a priovz and immediately, as, for
+instance, in the proposition that three points always lie in a {3 3
+plane. But a synthetic principle derived from concepts alone
+can never be immediately certain, for instance, the proposition
+that everything which happens has a cause. Here I must look
+round for a third something, namely, the condition of time-
+determination in an experience; I cannot obtain knowledge of
+such a principle directly and immediately from the concepts
+alone. Discursive principles are therefore quite different from
+intuitive principles, that is, from axioms; and always require
+a deduction. Axioms, on the other hand, require no such de-
+duction, and for the same reason are evident—a claim which
+the philosophical principles can never advance, however great
+their certainty. Consequently, thesynthetic propositions of pure,
+transcendental reason are, one and all, infinitely removed from
+being as evident—which is yet so often arrogantly claimed
+on their behalf-—as the proposition that twice two make four.

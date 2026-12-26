@@ -1,0 +1,43 @@
+B 268
+A 221
+B 269
+required for knowledge of objects. A concept which contains
+a synthesis is to be regarded as empty and as not related to
+any object, if this synthesis does not belong to experience
+either as being derived from it, in which case it is an empirical
+concept, or as being an a prtorid condition upon which experi-
+ence in general in its formal aspect rests, in which case it is
+a pure concept. In the latter case it still belongs to experience,
+inasmuch as its object is to be met with only in experience.
+For whence shall we derive the character of the possibility of
+an object which is thought through a synthetic @ prioré con-
+cept, if not from the synthesis which constitutes the form of
+the empirical knowledge of objects? It is, indeed, a necessary
+logical condition that a concept of the possible must not con-
+tain any contradiction; but this is not by any means sufficient
+to determine the objective reality of the concept, that is, the pos-
+sibility of such an object as is thought through the concept.
+Thus there is no contradiction in the concept of a figure which
+is enclosed within two straight lines, since the concepts of two
+straight lines and of their coming together contain no negation
+of a figure. The impossibility arises not from the concept in
+itself, but in connection with its construction in space, that is,
+from the conditions of space and of its determination. But
+these have an objective reality of their own, that is, they apply
+to possible things, since they contain @ priori in themselves
+the form of experience in general.
+We shall now proceed to show the far-reaching utility and
+influence of this postulate of possibility. If I represent to my-
+self a thing which is permanent, so that everything in it which
+changes belongs only to its state, I can never know from such
+a concept that a thing of this kind is possible. Or if I represent
+to myself something which is so constituted that if it is posited
+something else invariably and inevitably follows from it, this
+may certainly be so thought without contradiction; but this
+thought affords no means of judging whether this property
+(causality) is to be met with in any possible thing. Lastly,
+I can represent to myself diverse things (substances), which
+are so constituted that the state of the one carries with it some
+consequence in the state of the other, and this reciprocally;
+but I can never determine from these concepts, which contain
+a merely arbitrary synthesis, whether a relation of this kind

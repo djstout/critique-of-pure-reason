@@ -89,7 +89,8 @@ def main():
 
     problems = {
         # an OCR or maths leftover
-        "raw_markup": [p for p in body if re.search(r"\$|\\[a-z]+|<|>|\|", p)],
+        # (Kant's "(a + b) > a" is printed: a sign between two terms is not markup)
+        "raw_markup": [p for p in body if re.search(r"\$|\\[a-z]+|<|>|\|", re.sub(r"[\w)] [<>] [\w(]", "", p))],
         # a running title or chapter number left in the text
         "running_head": [p for p in body if re.fullmatch(r"(\d+ )?PROCESS AND REALITY( \d+)?", p, re.I)],
         # a straight quotation mark the typesetting missed

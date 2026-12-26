@@ -462,7 +462,7 @@ def body_html(sec, notes):
         elif kind == "minor":
             out.append(f'<p class="minor-heading">{typeset(b[1].replace("*", ""), notes.ref)}</p>')
         elif kind == "centre":
-            out.append(f'<p class="centre">{typeset(b[1], notes.ref)}</p>')
+            out.append(f'<p class="centre line">{typeset(b[1], notes.ref)}</p>')
         elif kind == "dedication":
             out.append(f'<p class="dedication-line">{typeset(b[1], notes.ref)}</p>')
         elif kind == "signature":
@@ -470,7 +470,7 @@ def body_html(sec, notes):
         elif kind == "titlepage":
             lines = [typeset(x.strip(), notes.ref) for x in b[1].split("//")]
             out.append('<div class="facsimile-title" lang="de" xml:lang="de">'
-                       + "".join(f"<p>{x}</p>" for x in lines) + "</div>")
+                       + "".join(f'<p class="tp-line">{x}</p>' for x in lines) + "</div>")
         elif kind == "break":
             out.append(f'<p class="scene-break">{typeset(b[1])}* * *</p>')
         elif kind == "contents":

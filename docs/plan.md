@@ -36,7 +36,7 @@ United States: published in 1929, so in the public domain since 1 January 2025. 
 PDF page p is leaf p - 1 (the PDF keeps leaf 0; scripts/volumes.py). Printed p. 1 is PDF 20; roman pages i-xiv are
 PDF 6-19. Five spreads were scanned twice, and the second copy of each is left out: PDF 87-88 (pp. 66-67 again),
 125-126 (pp. 102-103), 209-210 (pp. 184-185), 287-288 (pp. 260-261) and 413-414 (pp. 384-385). One leaf was not
-scanned at all: pp. 391-392, between PDF 419 (p. 390) and 420 (p. 393); they are set from the Osmania copy. So the
+scanned at all: pp. 392–393, between PDF 420 (p. 391) and 421 (p. 394); they are set from the Osmania copy. So the
 printed page is PDF - 19 to PDF 86, - 21 to 124, - 23 to 208, - 25 to 286, - 27 to 412, - 29 to 419, and - 27 from
 420 to the end (PDF 712, p. 685).
 

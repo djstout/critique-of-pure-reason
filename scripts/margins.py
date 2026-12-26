@@ -35,6 +35,14 @@ DIGIT = str.maketrans("IlOoSgzi", "11005921")
 # none (a speck, a note figure)
 MARGIN_FIXES = {}
 
+# References no reading has, read off the scan: proofreading/margin-additions.txt, a line to each, "PDF height ref
+# [side]": the height a fraction of the page's, the side (L or R) the column a two-column page prints it beside.
+ADDED = {}
+for line in (ROOT / "proofreading" / "margin-additions.txt").read_text().splitlines():
+    if line.strip():
+        f = line.split()
+        ADDED.setdefault(int(f[0]), []).append((float(f[1]), f"{f[2]} {f[3]}", f[4] if len(f) > 4 else ""))
+
 
 def norm(r):
     """A reading of a reference -> ("A", 257) or ("B", "xv"), or None."""
@@ -164,7 +172,12 @@ def candidates():
     for p in reconcile.PAGES:
         if p in reconcile.NO_MARGIN or p not in sizes:
             continue
-        for top, r, raw, who in page_refs(p, sizes[p][1]):
+        found, start = page_refs(p, sizes[p][1]), len(out)
+        for y, ref, side in ADDED.get(p, []):
+            r = norm(ref)
+            out.append((p, y * sizes[p][1], r[0], value(r), 10, f"added {side}".strip()))
+            found = [f for f in found if f[1] != r]
+        for top, r, raw, who in found:
             fixed = MARGIN_FIXES.get((p, raw))
             if fixed is not None:
                 if fixed:
@@ -177,6 +190,8 @@ def candidates():
                 out.append((p, top, r[0], value(r), len(who), raw))
             elif len(raw.replace(" ", "")) > 3:
                 out.append((p, top, "?", 0, 0, raw))
+        # in the page's order: by height, a two-column page's right column after its left
+        out[start:] = sorted(out[start:], key=lambda c: (c[5] == "added R", c[1]))
     return out
 
 
@@ -187,7 +202,7 @@ def best_run(items):
     for i, (v, w) in enumerate(items):
         score[i] = w
         for j in range(max(0, i - 60), i):           # a run's step is short: look back a little way
-            if items[j][0] < v and 0 < v - items[j][0] <= 30 and score[j] + w > score[i]:
+            if items[j][0] < v and (v - items[j][0] <= 30 or items[j][0] < 1000 <= v) and score[j] + w > score[i]:
                 score[i], prev[i] = score[j] + w, j
     if not n:
         return set()
@@ -226,6 +241,20 @@ def notes(report=False):
             for (v1, p1), (v2, p2) in zip(vals, vals[1:]):
                 if v2 != v1 + 1:
                     gaps.append(f"| {series} | {show(v1)} (PDF {p1}) | {show(v2)} (PDF {p2}) |")
+    # two readings agreeing is enough, though out of series (the A series steps back by a page or two where the book
+    # prints a first-edition passage)
+    have = {(cands[k][0], cands[k][2], cands[k][3]) for k in taken}
+    for k, (p, top, series, v, w, raw) in enumerate(cands):
+        if k not in taken and series in "AB" and w >= 2 and (p, series, v) not in have:
+            taken.add(k)
+            have.add((p, series, v))
+    gaps = []
+    for series in "AB":
+        vals = [(cands[k][3], cands[k][0]) for k in sorted(taken) if cands[k][2] == series]
+        seen = {v for v, _ in vals}
+        for (v1, p1), (v2, p2) in zip(vals, vals[1:]):
+            if v2 > v1 + 1 and v2 - v1 < 30 and not all(v in seen for v in range(v1 + 1, v2)):
+                gaps.append(f"| {series} | {show(v1)} (PDF {p1}) | {show(v2)} (PDF {p2}) |")
     result = {}
     for k, (p, top, series, v, w, raw) in enumerate(cands):
         if k in taken:

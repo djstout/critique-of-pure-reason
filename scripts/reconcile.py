@@ -40,8 +40,8 @@ HOCR = {base: ORIG / f"{VOLUMES[base]} - Internet Archive hOCR.html" for base in
 VISION = ROOT / "proofreading" / "readings" / "vision-boxes"
 WIT = ORIG / "witnesses"
 # PDF page = printed page + the offset (docs/plan.md): five spreads scanned twice (the second copy left out), and the
-# leaf of pp. 391-392 not scanned (set from the Osmania copy)
-OFFSETS = [(86, 19), (124, 21), (208, 23), (286, 25), (412, 27), (419, 29), (712, 27)]
+# leaf of pp. 392-393 not scanned (set from the Osmania copy)
+OFFSETS = [(86, 19), (124, 21), (208, 23), (286, 25), (412, 27), (420, 29), (712, 27)]
 ROMAN_OFFSET = {0: 5}                         # PDF 6 is p. i
 DUPLICATES = {87, 88, 125, 126, 209, 210, 287, 288, 413, 414}
 # Which volume each further copy is of: its pages are voted only with that volume's.
@@ -306,7 +306,7 @@ def drop_edge_refs(text):
     return t
 
 
-LOOKALIKE_REF = str.maketrans({"А": "A", "В": "B", "з": "3", "б": "6", "о": "o", "І": "I", "З": "3", "О": "O"})
+LOOKALIKE_REF = str.maketrans({"А": "A", "В": "B", "з": "3", "б": "6", "о": "o", "І": "I", "З": "3", "О": "O", "х": "x", "і": "i", "ї": "i", "í": "i"})
 
 
 def margin_refs(rows):

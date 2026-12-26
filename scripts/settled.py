@@ -5,6 +5,10 @@ marginal notes). Written from open.md and the crops of review_sheets.py; reconci
 over the vote.
 """
 SETTLED = {
+    (82, 'REASON By ⏎ I ⏎'): 'REASON ⏎ I ⏎',
+    (89, '⏎ exposttion ® ('): '⏎ exposition ^ (',
+    (517, 'an omnzitudo realitatis ® All'): 'an omnitudo realitatis . ^ All',
+    (707, ', III , 151 ; ⏎'): ', 111 , 151 ; ⏎',
     (14, ") : ; ⏎ MOTTO . : ' ' : ⏎"): ") : ; ⏎ MOTTO . : ' ' : ⏎",
     (14, ". ; . : ' A ⏎"): ". ; . : ' A ⏎",
     (14, "Aesthetic . ' ⏎ 43 ⏎ 45 ⏎ 48 ⏎ 52 ⏎ 55 ⏎ 58 ⏎"): "Aesthetic . ' ⏎ 43 ⏎ 45 ⏎ 48 ⏎ 52 ⏎ 55 ⏎ 58 ⏎",

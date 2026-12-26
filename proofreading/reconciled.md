@@ -537,7 +537,7 @@ of experience, they are no longer subject to any empirical
 test. The battle-field of these endless controversies is called
 metaphysics.
 Time was when metaphysics was entitled the Queen of
-the sciences; and if the will be taken for the deed, the pre-.
+all the sciences; and if the will be taken for the deed, the pre-.
 eminent importance of her accepted tasks gives her every
 right to this title of honour. Now, however, the changed
 fashion of the time brings her only scorn; a matron outcast
@@ -674,7 +674,7 @@ yond my power. I have to deal with nothing save reason itself
 and its pure thinking; and to obtain complete knowledge of
 these, there is no need to go far afield, since I come upon them
 in my own self. Common logic itself supplies an example, how
-the simple acts of reason can be enumerated completely
+all the simple acts of reason can be enumerated completely
 and systematically. The subject of the present enquiry is the
 [kindred] question, how much we can hope to achieve by
 
@@ -1277,7 +1277,7 @@ concepts of the understanding.
 
 is a quite separate self-subsistent unity, in which, as in an
 organised body, every member exists for every other, and
-for the sake of each, so that no principle can safely be
+all for the sake of each, so that no principle can safely be
 taken in any one relation, unless it has been investigated in
 the entirety of its relations to the whole employment of pure
 reason. Consequently, metaphysics has also this singular
@@ -1444,7 +1444,7 @@ to arrive at such insight it must make use of principles which,
 in fact, extend only to objects of possible experience, and
 which, if also applied to what cannot be an object of experience,
 always really change this into an appearance, thus rendering
-practical extensionof purereason impossible. I have therefore
+all practical extensionof purereason impossible. I have therefore
 found it necessary to deny knowledge, in order to make room
 for faith.! The dogmatism of metaphysics, that is, the precon-
 ception that it is possible to make headway in metaphysics with-
@@ -2200,7 +2200,7 @@ side my concept, there is no need to appeal to the testimony
 of experience in its support. That a body is extended is a pro-
 position that holds a priori and is not empirical. For, before
 appealing to experience, I have already in the concept of body
-the conditions required for my judgment. I have only to ex-
+all the conditions required for my judgment. I have only to ex-
 tract from it, in accordance with the principle of contradiction,
 the required predicate, and in so doing can at the same time
 become conscious of the necessity of the judgment—and that
@@ -2570,7 +2570,7 @@ pletely to understand its own power in respect of objects which
 can be presented to it in experience, it should easily be able to
 determine, with completeness and certainty, the extent and
 the limits of its attempted employment beyond the bounds of
-experience.
+all experience.
 We may, then, and indeed we must, regard as abortive all
 attempts, hitherto made, to establish a metaphysic dogmatic-
 ally. For the analytic part in any such attempted system,
@@ -2689,7 +2689,7 @@ for which the critique of pure reason has to lay down the
 complete architectonic plan. That is to say, it has to guaran-
 tee, as following from principles, the completeness and cer-
 tainty of the structure in all its parts. It is the system of
-principles of pure reason. ‘And if this critique is not
+all principles of pure reason. ‘And if this critique is not
 itself to be entitled a transcendental philosophy, it is solely be-
 cause, to be a complete system, it would also have to contain
 an exhaustive analysis of the whole of a priori human know-
@@ -2742,7 +2742,7 @@ be brought into the concept of duty, as representing either a
 hindrance, which we have to overcome, or an allurement, which
 must not be made into a motive. Transcendental philosophy is
 therefore a philosophy of pure and merely speculative reason.
-that is practical, so far as it contains motives, relates to
+All that is practical, so far as it contains motives, relates to
 feelings, and these belong to the empirical sources of know-
 ledge.
 If we are to make a systematic division of the science
@@ -2828,7 +2828,7 @@ of appearance that it allows of being ordered ^ in certain re-
 lations, I term the form of appearance. That in which alone
 the sensations can be posited and ordered in a certain form,
 cannot itself be sensation; and therefore, while the matter of
-appearance is given to us a posteriori only, its form must
+all appearance is given to us a posteriori only, its form must
 lie ready for the sensations a priori in the mind, and so must
 allow of being considered apart from all sensation.
 I term all representations pure (in the transcendental
@@ -2918,7 +2918,7 @@ Or are space and time such that they belong only to the form
 of intuition, and therefore to the subjective constitution of our
 mind, apart from which they could not be ascribed to anything
 whatsoever? In order to obtain light upon these questions,
-let us first give an exposition of the concept of space. ^
+let us first give an exposition of the concept of space.! By
 exposition ^ (expositio) I mean the clear, though not necessarily
 exhaustive, representation of that which belongs to a concept:
 the exposition is metaphysical when it contains that which
@@ -3138,7 +3138,7 @@ tion of our manner of sensibility, for instance, of sight, hearing,
 touch,? as in the case of the sensations of colours, sounds, and
 heat, which, since they are mere sensations and not intuitions,
 do not of themselves yield knowledge of any object, least of
-any a priori knowledge.
+all any a priori knowledge.
 The above remark is intended only to guard anyone from
 supposing that the ideality of space as here asserted can be
 illustrated by examples so altogether insufficient as colours,
@@ -3319,10 +3319,10 @@ for their objects outer things or not, belong, in themselves, as
 determinations of the mind, to our inner state; and since this
 inner state stands under the formal condition of inner intui-
 tion, and so belongs to time, time is an a priori condition of
-appearance whatsoever. It is the immediate condition of
+all appearance whatsoever. It is the immediate condition of
 inner appearances (of our souls), and thereby the mediate con-
 dition of outer appearances. Just as I can say a priori that
-outer appearances are in space, and are determined a priori
+all outer appearances are in space, and are determined a priori
 in conformity with the relations of space, I can also say, from
 the principle of inner sense, that all appearances whatsoever,
 that is, all objects of the senses, are in time, and necessarily
@@ -3346,7 +3346,7 @@ therefore a purely subjective condition of our (human) intuition
 (which is always sensible, that is, so far as we are affected by
 objects), and in itself, apart from the subject, is nothing.
 Nevertheless, in respect of all appearances, and therefore of
-the things which can enter into our experience, it is neces-
+all the things which can enter into our experience, it is neces-
 sarily objective. We cannot say that all things are in time, be-
 cause in this concept of things in general we are abstracting
 from every mode of their intuition and therefore from that
@@ -3555,7 +3555,7 @@ the whole constitution and all the relations of objects in
 space and time, nay space and time themselves, would vanish.
 As appearances, they cannot exist in themselves, but only
 in us. What objects may be in themselves, and apart from
-this receptivity of our sensibility, remains completely
+all this receptivity of our sensibility, remains completely
 unknown to us. We know nothing but our mode of perceiving
 them—a mode which is peculiar to us, and not necessarily
 shared in by every being, though, certainly, by every human
@@ -4439,7 +4439,7 @@ is no other mode of knowledge except by means of concepts.
 The knowledge yielded by understanding, or at least by the
 human understanding, must therefore be by means of concepts,
 and so is not intuitive, but discursive. Whereas ^ all intuitions,
-as sensible, rest on affections,? concepts rest on functions.
+as sensible, rest on affections,? concepts rest on functions. By
 ‘function’ I mean the unity of the act of bringing various repre-
 sentations under one common representation. Concepts are
 based on the spontaneity of thought, sensible intuitions on the
@@ -4687,7 +4687,7 @@ Section 3
 THE PURE CONCEPTS OF THE UNDERSTANDING, OR
 CATEGORIES
 General logic, as has been repeatedly said, abstracts from
-content of knowledge, and looks to some other source,
+all content of knowledge, and looks to some other source,
 whatever that may be, for the representations which it is
 to transform into concepts by process of analysis. Tran-
 scendental logic, on the other hand, has lying before it a mani-
@@ -5739,7 +5739,7 @@ of rule determines all the manifold, and limits it to conditions
 which make unity of apperception possible. The concept of
 this unity is the representation of the object = x, which I
 think through the predicates, above mentioned, of a triangle.
-knowledge demands a concept, though that concept
+All knowledge demands a concept, though that concept
 may, indeed, be quite imperfect or obscure. But a concept
 is always, as regards its form, something universal which
 serves as a rule. The concept of body, for instance, as the
@@ -5751,7 +5751,7 @@ and thereby the synthetic unity in our consciousness of them.
 The concept of body, in the perception of something outside
 us, necessitates the representation of extension, and there-
 with representations of impenetrability, shape, etc.
-necessity, without exception, is grounded in a tran-
+All necessity, without exception, is grounded in a tran-
 scendental condition. There must, therefore, be a transcend-
 ental ground of the unity of consciousness in the synthesis
 of the manifold of all our intuitions, and consequently also
@@ -5791,7 +5791,7 @@ tion is thus the a priori ground of all concepts, just as the
 manifoldness of space and time is the a priori ground of
 the intuitions of sensibility.
 This transcendental unity of apperception forms out of?
-possible appearances, which can stand alongside one
+all possible appearances, which can stand alongside one
 another in one experience, a connection of all these repre-
 sentations according to laws. For this unity of consciousness
 would be impossible if the mind in knowledge of the manifold
@@ -5915,7 +5915,7 @@ manifold of perceptions. These perceptions would not then
 belong to any experience, consequently would be without an
 object, merely a blind play of representations, less even than
 a dream.
-attempts to derive these pure concepts of understand-
+All attempts to derive these pure concepts of understand-
 ing from experience, and so to ascribe to them a merely em-
 pirical origin, are entirely vain and useless. I need not insist
 upon the fact that, for instance, the concept of a cause involves
@@ -5947,7 +5947,7 @@ scendental representation, numerical identity is inseparable
 from it, and is a priori certain. For nothing can come to our
 knowledge save in terms of this original apperception. Now,
 since this identity must necessarily enter into the synthesis of
-the manifold of appearances, so far as the synthesis is to
+all the manifold of appearances, so far as the synthesis is to
 yield empirical knowledge, the appearances are subject to
 a priori conditions, with which the synthesis of their apprehen-
 sion must be in complete accordance. The representation of
@@ -6221,7 +6221,7 @@ experience.
 The abiding and unchanging ‘I’ ^ (pure apperception)
 forms the correlate of all our representations in so far as it is
 to be at all possible that we should become conscious of them.
-consciousness as truly belongs to an all-comprehensive
+All consciousness as truly belongs to an all-comprehensive
 pure apperception, as all sensible intuition, as representation,
 does to a pure inner intuition, namely, to time. It is this
 apperception which must be added to pure imagination, in
@@ -6308,7 +6308,7 @@ thing more than a power of formulating rules through com-
 parison of appearances; it is itself the lawgiver of nature.
 Save through it, nature, that is, synthetic unity of the mani-
 fold of appearances according to rules, would not exist at
-(for appearances, as such, cannot exist outside us—they
+all (for appearances, as such, cannot exist outside us—they
 exist only in our sensibility); and this? nature, as object of
 knowledge in an experience, with everything which it may
 contain, is only possible in the unity of apperception. The
@@ -6778,7 +6778,7 @@ relation which is objectively valid, and so can be adequately
 distinguished from a relation of the-same representations
 that would have only subjective validity—as when they are
 connected according to laws of association. In the latter case,
-that I could say would be, ‘If I support a body, I feel an
+all that I could say would be, ‘If I support a body, I feel an
 impression of weight’; I could not say, ‘It, the body, is heavy’.
 Thus to say ‘The body is heavy’ is not merely to state that
 the two representations have always been conjoined in my
@@ -6795,7 +6795,7 @@ erroneous.
 <!-- Page 183 -->
 
 § 20
-Sensible Intuitions are subject to the Categories, as Con-
+All Sensible Intuitions are subject to the Categories, as Con-
 ditions under which alone their Manifold can come to-
 gether in one Consciousness
 The manifold given in a sensible intuition is necessarily
@@ -7373,7 +7373,7 @@ law of connection save that which the connecting faculty pre-
 scribes. Now it is imagination that connects the manifold of
 sensible intuition; and imagination is dependent for the unity
 of its intellectual synthesis upon the understanding, and for
-the manifoldness of its apprehension upon sensibility.
+the manifoldness of its apprehension upon sensibility. All
 possible perception is thus dependent upon synthesis of appre-
 hension, and this empirical synthesis in turn upon transcen-
 dental synthesis, and therefore upon the categories. Conse-
@@ -7934,7 +7934,7 @@ consciousness in one original apperception, they serve only to
 subordinate appearances to universal rules of synthesis, and
 thus to fit them for thoroughgoing connection in one ex-
 perience.
-our knowledge falls within the bounds of possible ex-
+All our knowledge falls within the bounds of possible ex-
 perience, and just in this universal relation to possible experi-
 ence consists that transcendental truth which precedes all
 empirical truth and makes it possible.
@@ -8080,7 +8080,7 @@ would contradict the object, the concept itself must neces-
 sarily be affirmed of it.
 The principle of contradiction must therefore be recognised
 as being the universal and completely sufficient principle of
-analytic knowledge; but beyond the sphere of analytic
+all analytic knowledge; but beyond the sphere of analytic
 knowledge it has, as a sufficient criterion of truth, no authority
 and no field of application. The fact that no knowledge can
 be contrary to it without self-nullification, makes this prin-
@@ -8523,7 +8523,7 @@ that objects of the senses may not conform to such rules of
 construction in space as that of the infinite divisibility of lines
 or angles, must ‘be given up. For if these objections hold good,
 we deny the objective validity of space, and consequently of
-mathematics, and no longer know why and how far
+all mathematics, and no longer know why and how far
 mathematics can be applicable to appearances. The synthesis
 of spaces and times, being a synthesis of the essential forms?
 of all intuition, is what makes possible the apprehension of
@@ -8593,7 +8593,7 @@ of sensation, an intensive magnitude, that is, a degree of
 influence on the sense [i. e. on the special sense involved],
 must be ascribed to all objects of perception, in so far as
 the perception contains sensation.
-knowledge by means of which I am enabled to know
+All knowledge by means of which I am enabled to know
 and determine a priori what belongs to empirical knowledge
 may be entitled an anticipation; and this is undoubtedly the
 sense in which Epicurus employed the term πρόληψις. But as
@@ -8691,7 +8691,7 @@ nitudes may also be called flowing, since the synthesis of
 productive imagination involved in their production is a pro-
 gression in time, and the continuity of time is ordinarily
 designated by the term flowing or flowing away.
-appearances, then, are continuous magnitudes, alike in
+All appearances, then, are continuous magnitudes, alike in
 their intuition, as extensive, and in their mere perception
 (sensation, and with it reality) as intensive. If the synthesis of
 the manifold of appearance is interrupted, we have an aggre-
@@ -8946,7 +8946,7 @@ tion, to which everything that is to belong to my knowledge
 (that is, to my unified 4 knowledge), and so can be an object for
 me, has to conform. This synthetic unity in the time-relations
 of all perceptions, as thus determined a priori, is the law, that
-empirical time-determinations must stand under rules of
+all empirical time-determinations must stand under rules of
 universal time-determination. The analogies of experience, with
 which we are now to deal, must be rules of this description.
 These principles have this peculiarity, that they are not
@@ -9058,7 +9058,7 @@ Principle of Permanence of Substance ®
 In all change of appearances substance is permanent; its
 quantum in nature is neither increased nor diminished. *
 * [In A:]
-appearances contain the permanent (substance) as the
+All appearances contain the permanent (substance) as the
 object itself, and the transitory * as its mere determination,
 that is, as a way ^ in which the object exists.
 1 [Reading, with Kehrbach, dessen for deren.]
@@ -9071,7 +9071,7 @@ that is, as a way ^ in which the object exists.
 
 <!-- Page 238 -->
 
-appearances are in time; and in it alone, as substrate
+All appearances are in time; and in it alone, as substrate
 (as permanent form of inner intuition), can either coexistence
 or succession be represented. Thus the time in which all
 change of appearances has to be thought, remains and does
@@ -9102,7 +9102,7 @@ and coexistence are only so many ways (modes of time) in
 which the permanent exists. And simultaneity and succes-
 * [This heading and the first paragraph substituted in B for:]
 Proof of this first Analogy
-appearances are in time. Time can determine them as
+All appearances are in time. Time can determine them as
 existing in a twofold manner, either as in succession to one
 another or as coexisting. Time, in respect of the former, is
 viewed as time-series, in respect of the latter as time-volume. ^
@@ -9233,7 +9233,7 @@ The correct understanding of the concept of alteration * is
 also grounded upon [recognition of] this permanence. Coming
 to be and ceasing to be are not alterations of that which comes
 to be or ceases to be. Alteration is a way of existing which
-follows upon another way of existing of the same object.
+follows upon another way of existing of the same object. All
 that alters persists, and only its state changes. ® Since this
 change thus concerns only the determinations, which can
 cease to be or begin to be, we can say, using what may seem
@@ -9293,7 +9293,7 @@ B
 SECOND ANALOGY
 Principle of Succession in Time, in accordance with the
 Law of Causality *
-alterations take place in conformity with the law of the
+All alterations take place in conformity with the law of the
 connection of cause and effect.
 Proof
 “(The preceding principle has shown that all appearances
@@ -9304,7 +9304,7 @@ substance as following on its not-being, or its not-being as
 following upon its being cannot be admitted—in other words,
 that there is no coming into being or passing away of sub-
 stance itself. Still otherwise expressed the principle is, that
-change (succession) of appearances is merely alteration.
+all change (succession) of appearances is merely alteration.
 Coming into being and passing away of substance are not
 alterations of it, since the concept of alteration presupposes
 one and the same subject as existing with two opposite deter-
@@ -9932,7 +9932,7 @@ itself a ground for being always mistrustful, and that, in the
 absence of evidence afforded by a thoroughgoing deduction,
 we may not believe and assume the justice of such claims, no
 matter how clear the dogmatic proof of them may appear to be.
-increase in empirical knowledge, and every advance of
+All increase in empirical knowledge, and every advance of
 perception, no matter what the objects may be, whether ap-
 pearances or pure intuitions, is nothing but an extension of the
 determination of inner sense, that is, an advance in time. This
@@ -9971,7 +9971,7 @@ C
 THIRD ANALOGY
 Principle of Coexistence, in accordance with the Law of
 Reciprocity or Community
-substances, in so far as they can be perceived to coexist in
+All substances, in so far as they can be perceived to coexist in
 space, are in thoroughgoing reciprocity *
 Proof
 1Things are coexistent when in empirical intuition the
@@ -9994,7 +9994,7 @@ exists the other exists at the same time, and that it is only
 because they thus coexist that the perceptions are able to
 * [In A:]
 Principle of Community
-substances, so far as they coexist, stand in thorough-
+All substances, so far as they coexist, stand in thorough-
 going community, that is, in mutual interaction.
 1 [This paragraph added in B.]
 
@@ -10119,7 +10119,7 @@ mercium the appearances, so far as they stand outside one
 another and yet in connection, constitute a composite (com-
 positum reale), and such composites are possible in many
 different ways. The three dynamical relations, from which
-others spring, are therefore inherence, consequence,? and
+all others spring, are therefore inherence, consequence,? and
 composition.
 These, then, are the three analogies of experience. They are
 simply principles of the determination of the existence of ap-
@@ -10190,7 +10190,7 @@ capable of being given to us. In this third [medium], ‘the
 essential form of which consists in the synthetic unity of the
 apperception of all appearances, we have found a priori con-
 ditions of complete and necessary determination of time for
-existence in the [field of] appearance, without which even
+all existence in the [field of] appearance, without which even
 empirical determination of time would be impossible. In it we
 have also found rules of synthetic unity a priori, by means of
 which we can anticipate experience. For lack of this method,
@@ -10408,7 +10408,7 @@ In the mere concept of a thing no mark ^ of its existence is
 to be found. For though it may be so complete that nothing
 which is required for thinking the thing with all its inner deter-
 minations is lacking to it, yet existence has nothing to do with
-this, but only with the question whether such a thing be so
+all this, but only with the question whether such a thing be so
 given us that the perception of it can, if need be, precede the
 concept. For that the concept precedes the perception signi-
 fies the concept’s mere possibility; the perception which sup-
@@ -10908,7 +10908,7 @@ But it is an even more noteworthy fact, that in order to
 understand the possibility of things in conformity with the
 categories, and so to demonstrate the objective reality of the
 latter, we need, not merely intuitions, but intuitions that are in
-cases outer intuitions. When, for instance, we take the pure
+all cases outer intuitions. When, for instance, we take the pure
 concepts of relation, we find, firstly, that in order to obtain
 something permanent in intuition corresponding to the con-
 cept of substance, and so to demonstrate the objective reality
@@ -10916,7 +10916,7 @@ of this concept, we require an intuition in space (of matter).
 • We can easily think the non-existence of matter. From this
 the ancients did not, however, infer its contingency. Even the
 change from being to not-being of a given state of a thing, in which
-alteration consists, does not prove the contingency of this
+all alteration consists, does not prove the contingency of this
 state, on the ground of the reality of its opposite. For instance, that
 a body should come to rest after having been in motion does not
 prove the contingency of the motion as being the opposite of the
@@ -11000,7 +11000,7 @@ consciousness, that is, by determination of our nature without
 the aid of outer empirical intuitions—as showing us the limits
 of the possibility of this kind of knowledge.
 The final outcome of this whole section is therefore this:
-principles of the pure understanding are nothing more than
+all principles of the pure understanding are nothing more than
 principles a priori of the possibility of experience, and to
 experience alone do all a priori synthetic propositions relate—
 indeed, their possibility itself rests entirely on this relation.
@@ -11026,7 +11026,7 @@ farther shores, deluding the adventurous seafarer ever anew
 with empty hopes, and engaging him in enterprises which
 he can never abandon and yet is unable to carry to com-
 pletion. Before we venture on this sea, to explore it in
-directions and to obtain assurance whether there be any
+all directions and to obtain assurance whether there be any
 ground for such hopes, it will be well to begin by casting
 a glance upon the map of the land which we are about
 to leave, and to enquire, first, whether we cannot in any
@@ -11206,7 +11206,7 @@ define them even if we wished. “For if we remove all those
 conditions of sensibility which mark them out as concepts of
 possible empirical employment, and view them as concepts of
 things in general and therefore of transcendental employment,
-that we can then do with them is to regard the logical
+all that we can then do with them is to regard the logical
 function in judgments [to which they give expression] as the
 condition of the possibility of the things themselves, without
 in the least being able to show how they can have application
@@ -11511,7 +11511,7 @@ noumenon in the negative sense, that is, of things which the
 understanding must think without this reference to our mode
 of intuition, therefore not merely as appearances but as
 things in themselves. At the same time the understanding is
-our representations are, it is true, referred by the under-
+All our representations are, it is true, referred by the under-
 standing to some object; and since appearances are nothing
 but representations, the understanding refers them to a some-
 thing, as the object of sensible intuition. But this something,
@@ -11964,7 +11964,7 @@ appearances. For one part of space, although completely simi-
 lar and equal to another part, is still outside the other, and for
 this very reason is a different part, which when added to it
 constitutes with it a greater space. The same must be true of
-things which exist simultaneously in the different spatial
+all things which exist simultaneously in the different spatial
 positions, however similar and equal they may otherwise be.
 2. Agreement and Opposition.—If reality is represented
 only by the pure understanding (realitas noumenon), no oppo-
@@ -12456,7 +12456,7 @@ what is entirely positive a zero (= 0). We are not, therefore, in
 a position to say that since conflict is not to be met with in
 the concepts of reality, all reality is int agreement with itself. “
 According to mere concepts the inner is the substratum of
-relational ª or outer determinations. If, therefore, I abstract
+all relational ª or outer determinations. If, therefore, I abstract
 from all conditions of intuition and confine myself to the con-
 cept of a thing in general, I can abstract from all outer rela-
 tion, and there must still be left a concept of something which
@@ -12884,7 +12884,7 @@ PURE REASON AS THE SEAT OF TRANSCENDENTAL
 ILLUSION
 A
 Reason in general
-our knowledge starts with the senses, proceeds from
+All our knowledge starts with the senses, proceeds from
 thence to understanding, and ends with reason, beyond which
 there is no higher faculty to be found in us for elaborating the
 matter of intuition and bringing it under the highest unity of
@@ -13219,7 +13219,7 @@ for making inferences, and they are not preceded by any
 a priori concepts of objects from which they could be inferred.
 On the other hand, their objective reality is founded solely
 on the fact that, since they constitute the intellectual form of
-experience, it must always be possible to show their appli-
+all experience, it must always be possible to show their appli-
 cation in experience.
 The title ‘concept of reason’ already gives a preliminary
 indication that we are dealing with something which does
@@ -13740,7 +13740,7 @@ perhaps make possible a transition from the concepts of
 nature to the practical concepts, and in that way may give
 support to the moral ideas themselves, bringing them into
 connection with the speculative knowledge of reason. As to
-this, we must await explanation in the sequel.
+all this, we must await explanation in the sequel.
 In accordance with our plan we leave aside the practical
 ideas, and consider reason only in its speculative, or rather,
 restricting ourselves still further, only in its transcendental
@@ -13868,7 +13868,7 @@ The relations which are to be universally found in all our
 representations are (1) relation to the subject; (2) relation to
 objects, either as appearances or as objects of thought in
 general. If we combine the subdivision with the main division,
-relation of representations, of which we can form either a
+all relation of representations, of which we can form either a
 concept or an idea, is then threefold: (1) the relation to the
 subject; (2) the relation to the manifold of the object in the
 [field of] appearance; (3) the relation to all things in general.
@@ -14147,7 +14147,7 @@ it can contain none but transcendental predicates of that ob-
 ject, since the least empirical predicate would destroy the
 rational purity of the science and its independence of all
 experience.
-that is here required is that we follow the guidance of
+All that is here required is that we follow the guidance of
 the categories, with this difference only, that since our starting-
 point is a given thing, ‘I’ as thinking being, we begin with the
 category of substance, whereby a thing in itself is represented,
@@ -14172,7 +14172,7 @@ changed this to: The soul exists as substance.]
 <!-- Page 358 -->
 
 It is in relation to possible objects in space. ®
-the concepts of pure psychology arise from these ele-
+All the concepts of pure psychology arise from these ele-
 ments, simply by way of combination, without admission of
 any other principle. This substance, merely as object of inner
 sense, gives the concept of immateriality; as simple substance,
@@ -14331,13 +14331,13 @@ tions to be thoughts, and in it, therefore, as the transcendental
 subject, all our perceptions must be found; but beyond this
 logical meaning of the ‘I’, we have no knowledge of the sub-
 ject in itself, which as substratum underlies this ‘I’, as it does
-thoughts. The proposition, ‘The soul is substance’, may,
+all thoughts. The proposition, ‘The soul is substance’, may,
 however, quite well be allowed to stand, if only it be recog-
 nised that this concept [of the soul as substance] does not
 carry ust a single step further, and so cannot yield us any of the
 usual deductions of the pseudo-rational doctrine of the soul,
 as, for instance, the everlasting duration of the human soul in
-changes and even in death—if, that is to say, we recognise
+all changes and even in death—if, that is to say, we recognise
 that this concept signifies a substance only in idea, not in reality.
 ^ [Reading, with Hartenstein, uns for unser.]
 
@@ -14509,7 +14509,7 @@ or relation to matter, this will be the same as if I had relegated
 this supposed psychological insight to the field of mere ideas,
 without any real objective use.
 In the Transcendental Aesthetic we have proved, beyond
-question, that bodies are mere appearances of our outer
+all question, that bodies are mere appearances of our outer
 sense and not things in themselves. We are therefore justified
 in saying that our thinking subject is not corporeal; in other
 words, that, inasmuch as it is represented by us as object of
@@ -14860,7 +14860,7 @@ things are external to one another, while yet the space itself is
 in us.
 From the start, we have declared ourselves in favour of
 this transcendental idealism; and our doctrine thus removes
-difficulty in the way of accepting the existence of matter
+all difficulty in the way of accepting the existence of matter
 on the unaided testimony of our mere self-consciousness, or of
 declaring it to be thereby proved in the same manner as the
 existence of myself as a thinking being is proved. There can
@@ -14982,7 +14982,7 @@ is, represented through perception, is also real in it. For if it
 were not real, that is, immediately given through empirical
 intuition, it could not be pictured in imagination, since what
 is real in intuitions cannot be invented a priori.
-outer perception, therefore, yields immediate proof of
+All outer perception, therefore, yields immediate proof of
 something real ‘in space, or rather is the real itself. In this
 sense empirical realism is beyond question; that is, there
 corresponds to our outer intuitions something real in space.
@@ -15332,7 +15332,7 @@ sophistical theories can hardly, therefore, at this stage have
 the clearness which is necessary for its complete success.
 The following comments will, I think, be helpful as contri-
 buting towards this ultimate clarity.
-objections can be divided into dogmatic, critical, and
+All objections can be divided into dogmatic, critical, and
 sceptical. A dogmatic objection is directed against a proposi-
 tion, a critical objection against the proof of a proposition.
 The former requires an insight into the nature of the object
@@ -15424,7 +15424,7 @@ physical influence, and consequently their objection is not so
 much a disproof of natural influence as of their own dualistic
 presupposition. For the difficulties in regard to the connection
 of our thinking nature with matter have their origin, one and
-in the illicitly assumed dualistic view, that matter as such
+all, in the illicitly assumed dualistic view, that matter as such
 is not appearance, that is, a mere representation of the mind
 to which an unknown object corresponds, but is the object in
 itself as it exists outside us independently of all sensibility.
@@ -15541,7 +15541,7 @@ We could not have attempted to do so at the beginning of this
 section without running the risk of becoming obscure or of
 clumsily anticipating the course of our argument. We shall
 now try to fulfil this obligation.
-illusion may be said to consist in treating the subjective
+All illusion may be said to consist in treating the subjective
 condition of thinking as being knowledge of the object. Further
 in the Introduction to the Transcendental Dialectic we have
 
@@ -15735,7 +15735,7 @@ namely, the permanence of this object. We are thus making an
 empirical, but in this case inadmissible, employment of the
 category.
 Finally, in order to show the systematic interconnection of
-these dialectical assertions of a pseudo-rational doctrine of
+all these dialectical assertions of a pseudo-rational doctrine of
 the soul in an order determined by pure reason, and so to show
 that we have them in their completeness, we may note that
 apperception has been carried through all the classes of the
@@ -15788,7 +15788,7 @@ itself further than possible experience can reach.
 <!-- Page 395 -->
 
 THE PARALOGISMS OF PURE REASON ^
-RESTATED IN SECOND EDITION]
+[AS RESTATED IN SECOND EDITION]
 SINCE? the proposition ‘I think’ (taken problematically) con-
 tains the form of each and every judgment of understanding
 and accompanies all categories as their vehicle, it is evident
@@ -15856,7 +15856,7 @@ revelation, in the poorest of all representations.
 conscious I am identical with myself, is likewise implied in the
 concepts themselves, and is therefore an analytic proposition.
 But this identity of the subject, of which I can be conscious in
-my ^ representations, does not concern any intuition of the
+all my ^ representations, does not concern any intuition of the
 subject, whereby it is given as object, and cannot therefore
 signify the identity of the person, if by that is understood the
 consciousness of the identity of one’s own substance, as a
@@ -16191,7 +16191,7 @@ of consciousness—which we only know because we cannot
 but make use of it, as indispensable for the possibility of
 experience—to pass out beyond experience (our existence in
 this life), and even to extend our knowledge to the nature of
-thinking beings in general, through the empirical, but in
+all thinking beings in general, through the empirical, but in
 respect of every sort of intuition the quite indeterminate pro-
 position, ‘I think’?
 Rational psychology exists not as doctrine, furnishing an
@@ -16313,7 +16313,7 @@ disproportioned to its use, and that therefore nothing is pur-
 poseless, but everything exactly conformed to its destiny in
 life—if we judged by such an analogy we should have to re-
 gard man, who alone can contain in himself the final end of
-this order, as the only creature that is excepted from it.
+all this order, as the only creature that is excepted from it.
 Man’s natural endowments—not merely his talents and the
 impulses to enjoy them, but above all else the moral law within
 him—go so far beyond all the utility and advantage which he
@@ -16563,7 +16563,7 @@ cause this unconditioned totality also underlies the concept
 they concern only the synthesis of appearances, therefore
 only empirical synthesis. When, on the contrary, the abso-
 lute totality is that of the synthesis of the conditions of
-possible things in general, it gives rise to an ideal of
+all possible things in general, it gives rise to an ideal of
 pure reason which, though it may indeed stand in a certain
 relation to the cosmical concept, is quite distinct from it.
 Accordingly, just as the paralogisms of pure reason formed
@@ -16596,7 +16596,7 @@ still, indeed, in terms of its relation to the empirical. This is
 achieved in the following manner. For a given conditioned,
 reason demands on the side of the conditions—to which as
 the conditions of synthetic unity the understanding subjects
-appearances—absolute totality, and in so doing converts
+all appearances—absolute totality, and in so doing converts
 the category into a transcendental idea. For only by carrying
 the empirical synthesis as far as the unconditioned is it en-
 abled to render it absolutely complete; and the unconditioned
@@ -16669,7 +16669,7 @@ appearance. For that we require to consider only the grounds,
 not the consequences.
 In arranging the table of ideas in accordance with the
 table of categories, we first take the two original quanta of
-our intuition, time and space. Time is in itself a series, and
+all our intuition, time and space. Time is in itself a series, and
 indeed the formal condition of all series. In it, in regard to a
 given present, the antecedents can be a priori distinguished as
 conditions (the past) from the consequents (the future). The
@@ -17368,7 +17368,7 @@ Proof
 Let us assume that com-
 posite substances are not
 made up of simple parts. If
-composition be then re-
+all composition be then re-
 moved in thought, no con-
 posite part, and (since we
 admit no simple parts) also
@@ -17568,7 +17568,7 @@ subtlety. Since space is not
 a composite made up of
 substances (nor even of
 real accidents), if I remove
-compositeness from it,
+all compositeness from it,
 nothing remains, not even the
 point. For a point is possible
 only as the limit of a space,
@@ -17596,7 +17596,7 @@ upon insight into the constitu-
 tion of space, in so far as space
 is in actual fact the formal
 condition of the possibility of
-matter. They regard them
+all matter. They regard them
 merely as inferences from ab-
 stract but arbitrary concepts,
 and so as not being applicable
@@ -18090,7 +18090,7 @@ appearances we have demon-
 strated only in so far as it
 is required to make an origin
 of the world conceivable; for
-the later following states
+all the later following states
 can be taken as resulting ac-
 cording to purely natural
 laws. But since the power
@@ -18460,7 +18460,7 @@ and a principle which will
 enable us to connect these,
 by means of mere concepts,
 with a necessary being. But
-this belongs to a tran-
+all this belongs to a tran-
 scendent philosophy; and
 that we are not yet in a
 position to discuss.
@@ -18582,7 +18582,7 @@ tion must itself again be
 determined as conditioned),
 and from this point of view
 everything unconditioned and
-absolute necessity com-
+all absolute necessity com-
 pletely vanish. Nevertheless,
 the method of argument in
 both cases is entirely in con-
@@ -19606,7 +19606,7 @@ representation is nothing but the thought of a possible ex-
 perience in its absolute completeness. Since the objects are
 nothing but mere representations, only in such a possible
 experience are they given. To say that they exist prior to
-my experience is only to assert that they are to be met
+all my experience is only to assert that they are to be met
 with if, starting from perception, I advance to that part of
 experience to which they belong. The cause of the empirical
 conditions of this advance (that which determines what mem-
@@ -19657,7 +19657,7 @@ what is deceptive in this pseudo-rational argument, if we first
 correct and define some of the concepts employed in it.
 In the first place, it is evident beyond all possibility of
 doubt, that if the conditioned is given, a regress in the series of
-its conditions is set us as a task. ^ For it is involved in the
+all its conditions is set us as a task. ^ For it is involved in the
 very concept of the conditioned that something is referred to a
 condition, and if this condition is again itself conditioned, to a
 more remote condition, and so through all the members of the
@@ -20215,7 +20215,7 @@ the world (although only negatively) prior to the regress—
 which is impossible. Since the world is not given me, in its
 totality, through any intuition, neither is its magnitude given
 me prior to the regress. We cannot, therefore, say anything at
-in regard to the magnitude of the world, not even that there
+all in regard to the magnitude of the world, not even that there
 is in it a regress in infinitum. All that we can do is to seek
 for the concept of its magnitude according to the rule which
 determines the empirical regress in it. This rule says no more
@@ -20306,7 +20306,7 @@ yield no actual perception (as is the case when for our con-
 sciousness they are too weak in degree to become experience),
 as appearances they none the less still belong to a possible
 experience.
-beginning is in time and all limits of the extended are
+All beginning is in time and all limits of the extended are
 in space. But space and time belong only to the world of sense.
 Accordingly, while appearances in the world are conditionally
 limited, the world itself is neither conditionally nor uncon-
@@ -20786,7 +20786,7 @@ experience.
 In its intelligible character (though we can only have a
 general concept of that character) this same subject must be
 considered to be free from all influence of sensibility and from
-determination through appearances. Inasmuch as it is
+all determination through appearances. Inasmuch as it is
 noumenon, nothing happens in it; there can be no change
 requiring dynamical determination in time, and therefore no
 causal dependence upon appearances. And consequently,
@@ -20962,7 +20962,7 @@ anything in nature ought to be other than what in all these
 time-relations it actually is. When we have the course of
 nature alone in view, ‘ought’ has no meaning whatsoever. It
 is just as absurd to ask what ought to happen in the natural
-world as to ask what properties a circle ought to have.
+world as to ask what properties a circle ought to have. All
 that we are justified in asking is: what happens in nature?
 what are the properties of the circle?
 This ‘ought’ expresses a possible action the ground of
@@ -21618,7 +21618,7 @@ contradictory opposites must belong to it. This principle ‘does
 not rest merely on the law of contradiction; for, besides con-
 sidering each thing in its relation to the two contradictory
 predicates, it also considers it in its relation to the sum of
-possibilities, that is, to the sum-total of all predicates of
+all possibilities, that is, to the sum-total of all predicates of
 things. Presupposing this sum as being an a priori condition,
 it proceeds to represent everything as deriving its own pos-
 sibility from the share which it possesses in this sum of all
@@ -21706,7 +21706,7 @@ not have the least notion of darkness, since they have none of
 light. The savage knows nothing of poverty, since he has no
 acquaintance with wealth. The ignorant have no concept of
 their ignorance, because they have none of knowledge, etc. “
-concepts of negations are thus derivative; it is the realities
+All concepts of negations are thus derivative; it is the realities
 which contain the data, and, so to speak, the material or
 transcendental content, for the possibility and complete
 determination of all things.
@@ -21714,7 +21714,7 @@ If, therefore, reason employs in the complete determina-
 tion of things a transcendental substrate that contains, as
 it were, the whole store of material from which all possible
 predicates of things must be taken, this substrate cannot be
-anything else than the idea of an omnitudo realitatis. ^
+anything else than the idea of an omnitudo realitatis. ^ All
 true negations are nothing but limitations—a title which
 would be inapplicable, were they not thus based upon the
 unlimited, that is, upon “the All.” *
@@ -21794,7 +21794,7 @@ archetype ^ (prototypon) of all things, which one and all, as
 imperfect copies (ectypa), derive from it the material of their
 possibility, and while approximating to it in varying degrees,
 yet always fall very far short of actually attaining it.
-possibility of things (that is, of the synthesis of the mani-
+All possibility of things (that is, of the synthesis of the mani-
 fold, in respect of its content) must therefore be regarded as
 derivative, with only one exception, namely, the possibility of
 that which includes in itself all reality. This latter possibility
@@ -21837,7 +21837,7 @@ reality must condition the possibility of all things as their
 ground, not as their sum; and the manifoldness of things
 must therefore rest, not on the limitation of the primordial
 being itself, but on all that follows from it, including therein
-our sensibility, and all reality in the [field of] appearance
+all our sensibility, and all reality in the [field of] appearance
 —existences of a kind which cannot, as ingredients, belong
 to the idea of the supreme being.
 If, in following up this idea of ours, we proceed to hypos-
@@ -21845,7 +21845,7 @@ tatise it, we shall be able to determine the primordial being
 through the mere concept of the highest reality, as a being that
 is one, simple, all-sufficient, eternal, etc. In short, we shall be
 able to determine it, in its unconditioned completeness, through
-predicaments. The concept of such a being is the concept of
+all predicaments. The concept of such a being is the concept of
 God, taken in the transcendental sense; and the ideal of pure
 reason, as above defined, is thus the object of a transcendental
 theology.
@@ -22133,7 +22133,7 @@ understanding, as step by step it has come to apprehend its
 own requirements.
 There are only three possible ways of proving the existence
 of God by means of speculative reason.
-the paths leading to this goal begin either from deter-
+All the paths leading to this goal begin either from deter-
 minate experience and the specific constitution of the world of
 sense as thereby known, and ascend from it, in accordance
 with laws of causality, to the supreme cause outside the
@@ -22185,7 +22185,7 @@ indeed strange and perplexing, namely, that while the infer-
 
 ence from a given existence in general to some absolutely
 necessary being seems to be both imperative and legitimate,
-those conditions under which alone the understanding can
+all those conditions under which alone the understanding can
 form a concept of such a necessity are so many obstacles in
 the way of our doing so.
 In all ages men have spoken of an absolutely necessary
@@ -22216,7 +22216,7 @@ angles, is absolutely necessary, has been taken as justifying us
 in speaking of an object which lies entirely outside the sphere
 of our understanding as if we understood perfectly what it is
 that we intend to convey by the concept of that object.
-the alleged examples are, without exception, taken
+All the alleged examples are, without exception, taken
 from judgments, not from things and their existence. But the
 unconditioned necessity of judgments is not the same as an
 absolute necessity of things. The absolute necessity of the
@@ -23434,7 +23434,7 @@ give additional weight to other proofs (if such there be); but
 taken alone, it serves only to prepare the understanding for
 theological knowledge, and to give it a natural leaning in this
 direction, not to complete the work in and by itself.
-this clearly points to the conclusion that transcendental
+All this clearly points to the conclusion that transcendental
 questions allow only of transcendental answers, that is, an-
 swers exclusively based on concepts that are a priori, without
 the least empirical admixture. But the question under con-
@@ -24074,7 +24074,7 @@ genus. From this principle there follows, as its immediate con-
 sequence: datur continuum formarum, that is, that all differ-
 ences of species border upon one another, admitting of no
 transition from one to another per saltum, but only through
-the smaller degrees of difference that mediate between
+all the smaller degrees of difference that mediate between
 them. In short, there are no species or subspecies which (in
 the view of reason) are the nearest possible to each other; still
 other intermediate species are always possible, the difference
@@ -24419,7 +24419,7 @@ principles of the understanding.
 I shall endeavour to make this clearer. In conformity with
 these ideas as principles we shall, first, in psychology, under
 the guidance of inner experience, connect all the appearances,
-the actions and receptivity of our mind, as if the mind were
+all the actions and receptivity of our mind, as if the mind were
 a simple substance which persists with personal identity (in
 this life at least), while its states, to which those of the body
 belong only as outer conditions, are in continual change.
@@ -24474,7 +24474,7 @@ reason that is bent upon completing the tasks which it has
 set itself. They ought not to be assumed as existing in
 themselves, but only as having the reality of a schema—the
 schema of the regulative principle of the systematic unity of
-knowledge of nature. They should be regarded only as
+all knowledge of nature. They should be regarded only as
 analoga of real things, not as in themselves real things. We
 remove from the object of the idea the conditions which limit
 the concept provided by our understanding, but which also
@@ -24518,7 +24518,7 @@ of all things. This, indeed, is how we must think it, in
 so far as we venture to think it as a special object, and do
 not rather remain satisfied with the mere idea of the regu-
 lative principle of reason, leaving aside the completion of
-conditions of thought as being too surpassingly great
+all conditions of thought as being too surpassingly great
 for the human understanding. The latter procedure is, how-
 ever, inconsistent with the pursuit of that complete system-
 atic unity in our knowledge to which reason at least sets
@@ -25053,7 +25053,7 @@ up with the very nature of our reason. This same idea is on
 that account legislative for us; and it is therefore very natural
 that we should assume a corresponding legislative reason
 (intellectus archetypus), from which, as the object of our reason,
-systematic unity of nature is to be derived.
+all systematic unity of nature is to be derived.
 In discussing the antinomy of pure reason we have stated
 that the questions propounded by pure reason must in every
 case admit of an answer, and that in their regard it is not per-
@@ -25089,7 +25089,7 @@ ideal.
 <!-- Page 593 -->
 
 we reply that this question is entirely without meaning. For
-categories through which we can attempt to form a concept
+all categories through which we can attempt to form a concept
 of such an object allow only of empirical employment, and
 have no meaning whatsoever when not applied to objects of
 possible experience, that is, to the world of sense. Outside this
@@ -25578,7 +25578,7 @@ that is, for addition, subtraction, extraction of roots, etc. Once
 it has distinguished in the universal concept of magnitudes the
 different relations in which the magnitudes may stand, it ex-
 hibits in intuition, in accordance with certain universal rules,
-the various operations through which the quantities are
+all the various operations through which the quantities are
 produced and modified. When, for instance, one quantity is to
 be divided by another, their symbols are placed together, in
 accordance with the sign for division, and similarly in the other
@@ -25647,7 +25647,7 @@ This naturally leads on to the question, what can be the cause
 which necessitates such a twofold employment of reason, and
 how we are to recognise whether it is the first or the second
 method that is being employed.
-our knowledge relates, finally, to possible intuitions,
+All our knowledge relates, finally, to possible intuitions,
 for it is through them alone that an object is given. Now an a
 priori concept, that is, a concept which is not empirical, either
 already includes in itself a pure intuition (and if so, it can
@@ -26391,7 +26391,7 @@ candid admission of the weaknesses which have become ob-
 vious to it through its own self-examination’. If, on the other
 hand, we should ask Priestley, who was wholly devoted to the
 empirical employment of reason and out of sympathy with
-transcendent speculation, what motives had induced him—
+all transcendent speculation, what motives had induced him—
 himself a pious and zealous teacher of religion—to pull down
 two such pillars of all religion as the freedom and immortality
 of the soul (the hope of a future life is for him only the expecta-
@@ -26816,7 +26816,7 @@ experience, and to a certain subjective necessity which it
 thereby acquires, and which he entitles custom. From the
 incapacity of our reason to make use of this principle in any
 manner that transcends experience, he inferred the nullity of
-pretensions of reason to advance beyond the empirical.
+all pretensions of reason to advance beyond the empirical.
 A procedure of this kind—subjecting the facts ^ of reason
 to examination, and if necessary to blame—may be entitled
 the censorship of reason. This censorship must certainly lead
@@ -26843,7 +26843,7 @@ the future it may be able to choose its path with more certainty.
 But itis no dwelling-place for permanent settlement. Such can
 be obtained only through perfect certainty in our knowledge,
 alike of the objects themselves and of the limits within which
-our knowledge of objects is enclosed.
+all our knowledge of objects is enclosed.
 Our reason is not like a plane indefinitely far extended,
 the limits of which we know in a general way only; but must
 rather be compared to a sphere, the radius of which can be
@@ -26890,7 +26890,7 @@ on the plea of our incapacity, decline to occupy ourselves with
 their further investigation; for since reason is the sole begetter
 of these ideas, it is under obligation to give an account of their
 validity or of their illusory, dialectical nature.
-sceptical polemic should properly be directed only
+All sceptical polemic should properly be directed only
 against the dogmatist, who, without any misgivings as to his
 fundamental objective principles, that is, without criticism,
 1 [Reading, with Erdmann, Erkenninisse for Erkenninis.]
@@ -28054,7 +28054,7 @@ that we have just stated, and whether, therefore, reason may
 not be able to supply to us from the standpoint of its practical
 interest what it altogether refuses to supply in respect of its
 speculative interest.
-the interests of my reason, speculative as well as
+All the interests of my reason, speculative as well as
 practical, combine in the three following questions:
 1. What can I know?
 2. What ought I to do?
@@ -28952,7 +28952,7 @@ jectively also, only when they have been derived from uni-
 versal sources of reason, that is, from principles—the sources
 from which there can also arise criticism, nay, even the rejec-
 tion of what has been learnt.
-knowledge arising out of reason is derived either from
+All knowledge arising out of reason is derived either from
 concepts or from the construction of concepts. The former is
 called philosophical, the latter mathematical. I have already
 treated of the fundamental difference between these two modes
@@ -28979,7 +28979,7 @@ source, and cannot be disputed; and this, in turn, is owing to
 the fact that the employment of reason is here in concreto only,
 although likewise a priori, namely, in intuition which is pure,
 and which precisely on that account is infallible, ‘excluding
-illusion and error. Mathematics, therefore, alone of all the
+all illusion and error. Mathematics, therefore, alone of all the
 sciences (a priori) arising from reason, can be learned; philo-
 sophy can never be learned, save only in historical fashion;
 as regards what concerns reason, we can at most learn to
@@ -29069,7 +29069,7 @@ the law of nature, but also the moral law, presenting them
 at first in two distinct systems, but ultimately in one single
 philosophical system. The philosophy of nature deals with all
 that is, the philosophy of morals with that which ought to be.
-philosophy is either knowledge arising out of pure
+All philosophy is either knowledge arising out of pure
 reason, or knowledge obtained by reason from empirical
 principles. The former is termed pure, the latter empirical
 philosophy.
@@ -29086,7 +29086,7 @@ prehending the investigation of all that can ever be known
 a priori as well as the exposition of that which constitutes a
 system of the pure philosophical modes of knowledge of this
 type—in distinction, therefore, from all empirical and from
-mathematical employment of reason.
+all mathematical employment of reason.
 Metaphysics is divided into that of the speculative and that
 of the practical employment of pure reason, and is there-
 fore either metaphysics of nature or metaphysics of morals.
@@ -29187,7 +29187,7 @@ coveries which each claimed to have made on his own separate
 path, with the result that their science has been brought into
 contempt, first among outsiders, and finally even among
 themselves.
-pure a priori knowledge, owing to the special faculty
+All pure a priori knowledge, owing to the special faculty
 of knowledge in which alone it can originate, has in itself a
 peculiar unity; and metaphysics is the philosophy which has
 as its task the statement of that knowledge in this systematic
@@ -29216,7 +29216,7 @@ or, in more adequate terms, is either immanent or transcen-
 dent. The former is concerned with such knowledge of nature
 as can be applied in experience (in concreto), the latter with
 that connection of objects of experience which transcends
-experience. This transcendent physiology has as its object
+all experience. This transcendent physiology has as its object
 either an inner connection or an outer connection, both, how-
 ever, transcending possible experience. As dealing with an
 inner connection it is the physiology of nature as a whole,
@@ -30348,7 +30348,7 @@ Syllogism, 301 ff., 305-7, 315 ff., 510;
 singular judgments in, 107; hypo-
 thetical syllogisms, 110
 Synopsis, 127, 130
-Synthesis, meaning of term, III, 151;
+Synthesis, meaning of term, 111, 151;
 and analysis of concepts, 14, 47,
 60-61, III-12; as necessary for ex-
 perience and knowledge, 112, 127,

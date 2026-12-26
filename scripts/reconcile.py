@@ -283,11 +283,12 @@ def base_pages(part="body"):
 # Kant's page in the margin, A for the first edition's and B for the second's ("A 257", "B xv."): Vision runs it into
 # the line it stands beside
 MARGIN_REF = r"[{(\\|\[]?[AB] ?(?:[0-9IlOoSgziзбоІ]{1,3}|[xvil]{1,6})\.?"
-# The margins are read by scripts/margins.py, not voted here
+# The margins are read by scripts/margins.py, not voted here. A reference at a line's edge has a figure in it ("All",
+# "all" are words, not A 11)
 VOTE_MARGINS = False
-EDGE_REF_START = re.compile(r"^[{(\[|\\]?\s?(?:[AaBВА8$฿]\s?[0-9IlOoSgziзбоІ]{1,3}[.,]?\s?[)}\]|J]?"
+EDGE_REF_START = re.compile(r"^[{(\[|\\]?\s?(?:[AaBВА8$฿]\s?(?=[0-9IlOoSgziзбоІ]{0,2}[0-9зб])[0-9IlOoSgziзбоІ]{1,3}[.,]?\s?[)}\]|J]?"
                             r"|(?:[1-9] )?[0-9]{2,3}\s?[)}\]|J])\s+(?=[\w“‘\"'(\[—-])")
-EDGE_REF_END = re.compile(r"(?<=\S)\s+[{(\[|\\]?[AВАB]\s?[0-9IlOoSgziзбоІy]{1,3}\.?$")
+EDGE_REF_END = re.compile(r"(?<=\S)\s+[{(\[|\\]?[AВАB]\s?(?=[0-9IlOoSgziзбоІy]{0,2}[0-9зб])[0-9IlOoSgziзбоІy]{1,3}\.?$")
 
 
 def drop_edge_refs(text):

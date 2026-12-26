@@ -247,6 +247,8 @@ def notes(report=False):
     for k, (p, top, series, v, w, raw) in enumerate(cands):
         # (but not a roman page past the prefaces: "All" at a line's start read as "A ll")
         if k not in taken and series in "AB" and w >= 2 and (p, series, v) not in have and not (v < 1000 and p > 60):
+            if series == "B" and (p - 1, "B", v) in have:
+                continue
             taken.add(k)
             have.add((p, series, v))
     gaps = []

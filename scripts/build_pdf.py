@@ -31,6 +31,7 @@ PRINT_CSS = """
 }
 @page cover { margin: 0; @top-center { content: none } @bottom-center { content: none } }
 @page front { @top-center { content: none } @bottom-center { content: none } }
+@page divider { @top-center { content: none } @bottom-center { content: none } }
 @page :blank { @top-center { content: none } @bottom-center { content: none } }
 
 html { font-family: "Iowan Old Style", "Palatino", "Georgia", serif; font-size: 10.5pt; }
@@ -38,6 +39,8 @@ body { padding: 0; margin: 0; }
 section.chapter { page-break-before: always; }
 section.cover-page { page: cover; }
 section.front { page: front; }
+section.divider { page: divider; }
+.title-page, .title-page p, .title-page h1 { hyphens: none; -webkit-hyphens: none; }
 .chapter-header .h-title { string-set: chapter attr(data-run); bookmark-level: 1; }
 .hgroup h2.h-title { bookmark-level: 2; }
 h3, h4, h5, h6 { bookmark-level: none; }
@@ -61,6 +64,10 @@ a { color: #1f4b82; text-decoration: none; }
 aside.footnote { font-size: 0.85em; }
 .figure img { max-height: 4.2in; }
 .az-bar { font-size: 8pt; line-height: 1.6; }
+section#index .az-bar { display: none; }
+section#index .idx-columns { column-count: 2; column-gap: 0.25in; }
+section#index h2.idx-letter { font-size: 9.5pt; margin: 0.6em 0 0.2em 0; break-after: avoid; }
+section#index p.idx-entry { font-size: 8pt; line-height: 1.3; border-bottom: none; padding: 0.04em 0 0.04em 0.8em; margin: 0.08em 0; text-indent: -0.8em; }
 """
 
 
@@ -105,7 +112,20 @@ def main():
             continue
         b = fix_links(body_of((oebps / f).read_text(encoding="utf-8")), here)
         b = re.sub(r'\bTap (any|a|the)\b', r'Click \1', b).replace(" tap ", " click ")
-        cls = "chapter front" if here == "title" else "chapter"
+        is_divider = (
+            here != "title"
+            and '<p>' not in b
+            and '<p class="first">' not in b
+            and ('part-header' in b or 'chapter-header' in b)
+            and 'toc-list' not in b
+            and 'title-page' not in b
+        )
+        if here == "index" and '<div class="chapter-header">' in b:
+            head_end = b.find('</div>', b.find('<div class="chapter-header">'))
+            if head_end != -1:
+                head_end += len('</div>')
+                b = b[:head_end] + '<div class="idx-columns">' + b[head_end:] + '</div>'
+        cls = "chapter front" if here == "title" else ("chapter divider" if is_divider else "chapter")
         sections.append(f'<section class="{cls}" id="{here}">{b}</section>')
 
     css = (oebps / "style.css").read_text(encoding="utf-8")

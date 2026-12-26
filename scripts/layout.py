@@ -816,13 +816,16 @@ def join_lines(a, b, words):
         return b
     if a.endswith("-") and not a.endswith("--"):
         whole, compounds = words
+        m_pre = re.match(r"((?:⟦[^⟧]*⟧)+)", b)
+        b_marks = m_pre.group(1) if m_pre else ""
+        b_body = b[len(b_marks):]
         m1 = re.search(r"([A-Za-zÀ-žāēīōū]+)-$", a)
-        m2 = re.match(r"([A-Za-zÀ-žāēīōū]+)", b)
+        m2 = re.match(r"([A-Za-zÀ-žāēīōū]+)", b_body)
         if m1 and m2:
             w1, w2 = m1.group(1).lower(), m2.group(1).lower()
             if f"{w1}-{w2}" in {w.lower() for w in JOIN} or f"{w1}-{w2}" not in compounds and f"{w1}-{w2}" not in KEEP and \
                     (w1 + w2 in whole or in_dictionary(w1 + w2)):
-                return a[:-1] + b
+                return a[:-len(m1.group(1)) - 1] + b_marks + m1.group(1) + b_body
             KEPT.append(f"{m1.group(1)}-{m2.group(1)}")
         return a + b
     if re.search(r"\b[A-Z]——$", a) and re.match(r"[a-zà-ÿ]", b):

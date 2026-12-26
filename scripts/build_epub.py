@@ -55,7 +55,7 @@ OUT = ROOT / "build" / "Critique of Pure Reason.epub"
 BOOK_ID = "urn:uuid:" + str(uuid.uuid5(uuid.NAMESPACE_URL, "reader-edition/critique-of-pure-reason/1929"))
 
 # The Anamnesis Edition: its number (raise it for each release) and who prepared it
-EDITION, EDITION_YEAR, EDITOR = "1.0", "2026", "Daniel Stout II"
+EDITION, EDITION_YEAR, EDITOR = "1.1", "2026", "Daniel Stout II"
 REPO = "https://github.com/djstout/critique-of-pure-reason"
 SCANS = ["https://archive.org/details/dli.ministry.14469", "https://archive.org/details/in.ernet.dli.2015.207294"]
 TITLE, AUTHOR, TRANSLATOR = "Critique of Pure Reason", "Immanuel Kant", "Norman Kemp Smith"
@@ -257,10 +257,12 @@ def sections_from_text(pages, words):
             if prev is None:
                 sec.blocks.append(["p", mark() + rest])
                 return
+            m_pre = re.match(r"((?:⟦[^⟧]*⟧)+)", rest)
+            rest_body = rest[m_pre.end():] if m_pre else rest
             joined = layout.join_lines(prev[1], rest, words)
-            cut = len(joined) - len(rest)
-            if joined.endswith(rest) and prev[1].endswith("-") and cut == len(prev[1]) - 1:
-                cut += re.match(r"[^\s]*", rest).end()          # after the word the page broke
+            cut = len(joined) - len(rest_body)
+            if joined.endswith(rest_body) and prev[1].endswith("-"):
+                cut += re.match(r"[^\s]*", rest_body).end()      # after the word the page broke
             prev[1] = joined[:cut] + mark() + joined[cut:]
             return
         if re.match(r"[{#>]|\[\^\d+\]:", line):
